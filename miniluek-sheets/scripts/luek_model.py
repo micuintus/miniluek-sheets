@@ -6,9 +6,9 @@ red (R) or green (G) with a cream right triangle in one corner: full vertical si
 half the tile width. BL = bottom-left, TR = top-right, ...
 
 A tile placed in the lid row far from the hinge appears in the base row away from the hinge,
-same column. All patterns used here are top-bottom symmetric, so they do not depend on how the
-closed box is turned over. The table was mapped from published example exercises and checked
-on a physical box.
+same column. The patterns show the base with the hinge at the top. A box turned over sideways
+ends with the hinge near the child, and the pattern stands on its head. The table was mapped
+from published example exercises and checked on a physical box.
 """
 
 BACK = {
