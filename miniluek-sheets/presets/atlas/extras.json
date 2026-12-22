@@ -1,0 +1,88 @@
+{
+  "en": {
+    "title": "Nia’s Picture Atlas",
+    "tag": "The child places all twelve tiles.",
+    "steps": [
+      [
+        "Print",
+        "A4 landscape, in colour, actual size (100%). Page 3 shows whether your miniLÜK box fits. No box? Cut out the paper tiles on page 2."
+      ],
+      [
+        "Play",
+        "Choose a page together and read the story aloud. Teach a new idea with real things first. If the second painting distracts, cover it. Ten minutes are plenty."
+      ],
+      [
+        "Place",
+        "The number beside a picture is the tile. How many tulips do you see above? Put tile 4 on the answer 2. Pink circle to pink circle, blue square to blue square. With a gold-rimmed number, choose from all twelve answers."
+      ],
+      [
+        "Check",
+        "Close the box and turn it over so the hinge is at the top, like the grey one above the little pattern. Open it. Do the colours and the pale corners match? Look at a mismatch together. Time for a break after six tiles? Leave them where they are and finish later."
+      ]
+    ],
+    "note": "The forty pages get harder in four steps of ten. Start where it is fun. One page a day is enough.",
+    "tiles": "Paper tiles for playing without a box",
+    "paper": [
+      [
+        "1  Cut",
+        "Print this page at 100% on thick paper. Cut along the solid lines."
+      ],
+      [
+        "2  Fold",
+        "Fold each strip on the dashed line, number outside, and glue it together."
+      ],
+      [
+        "3  Flip",
+        "Place the tiles as usual. Then flip each one over its upper edge. The grey mark is at the top. Compare with the pattern."
+      ]
+    ],
+    "fit": [
+      "Fit test: print at 100% (actual size). The line below must be 10 cm.",
+      "Open the box, lay the clear lid on this sheet, hinge on the lower edge.",
+      "Every frame should sit in the middle of one compartment. Cross in the first frame to cross in the sixth: 20.5 cm."
+    ]
+  },
+  "de": {
+    "title": "Nias Bilderatlas",
+    "tag": "Das Kind legt alle zwölf Plättchen selbst.",
+    "steps": [
+      [
+        "Drucken",
+        "A4 quer, in Farbe, in Originalgröße (100 %). Seite 3 zeigt, ob Ihr miniLÜK-Kasten passt. Kein Kasten im Haus? Auf Seite 2 sind Plättchen zum Ausschneiden."
+      ],
+      [
+        "Spielen",
+        "Suchen Sie gemeinsam ein Blatt aus und lesen Sie die Geschichte vor. Zeigen Sie Neues erst mit echten Dingen. Lenkt das zweite Bild ab, decken Sie es zu. Zehn Minuten reichen."
+      ],
+      [
+        "Legen",
+        "Die Nummer am Bild ist das Plättchen. Wie viele Tulpen sind oben zu sehen? Plättchen 4 kommt auf die Antwort 2. Rosa Kreis zu rosa Kreis, blaues Quadrat zu blauem Quadrat. Bei Nummern mit Goldrand stehen alle zwölf Antworten zur Wahl."
+      ],
+      [
+        "Prüfen",
+        "Schließen Sie den Kasten und drehen Sie ihn so um, dass das Scharnier oben liegt, wie das graue über dem kleinen Muster. Stimmen Farben und helle Ecken? Schauen Sie Fehler gemeinsam an. Pause nach sechs Plättchen? Einfach liegen lassen und später weiterspielen."
+      ]
+    ],
+    "note": "Die vierzig Blätter werden in vier Stufen zu je zehn schwerer. Fangen Sie an, wo es Spaß macht. Ein Blatt am Tag genügt.",
+    "tiles": "Papierplättchen zum Spielen ohne Kasten",
+    "paper": [
+      [
+        "1  Schneiden",
+        "Diese Seite mit 100 % auf festes Papier drucken. An den durchgezogenen Linien ausschneiden."
+      ],
+      [
+        "2  Falten",
+        "Jeden Streifen an der gestrichelten Linie falten, die Zahl nach außen, und zusammenkleben."
+      ],
+      [
+        "3  Umklappen",
+        "Plättchen wie gewohnt legen. Dann jedes über seine obere Kante umklappen. Die graue Marke liegt oben. Mit dem Muster vergleichen."
+      ]
+    ],
+    "fit": [
+      "Passtest: mit 100 % drucken (tatsächliche Größe). Die Linie unten muss 10 cm lang sein.",
+      "Kasten aufklappen und den durchsichtigen Deckel so auf das Blatt legen, dass das Scharnier unten liegt.",
+      "Jeder Rahmen liegt mittig in einem Fach. Mitte des ersten bis Mitte des sechsten Rahmens: 20,5 cm."
+    ]
+  }
+}

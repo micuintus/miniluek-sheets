@@ -1,0 +1,1410 @@
+{
+  "treats": {
+    "pattern": 8,
+    "art": [
+      "buns",
+      "squirrel"
+    ],
+    "en": [
+      "Catch breakfast!",
+      "The bear flips. The squirrel catches. Or was it the other way round?",
+      "Find the same treats, just as many. They may sit differently."
+    ],
+    "de": [
+      "Frühstück im Flug",
+      "Der Bär wirft, das Eichhörnchen fängt. Oder war es umgekehrt?",
+      "Finde die gleichen Leckereien, genauso viele. Sie liegen jetzt anders."
+    ]
+  },
+  "sleepy": {
+    "pattern": 50,
+    "art": [
+      "swing",
+      "tumble"
+    ],
+    "en": [
+      "Nobody is sleepy",
+      "Nia brings her friends in from the tree. Only one falls asleep.",
+      "Listen to one question. Find the animal in the picture, then below."
+    ],
+    "de": [
+      "Niemand ist müde",
+      "Nia holt ihre Freunde vom Baum. Nur einer schläft ein.",
+      "Hör dir eine Frage an. Such das Tier erst im Bild, dann unten."
+    ],
+    "questions": [
+      [
+        "bear",
+        "Who hugs the tree?",
+        "Wer umarmt den Baum?"
+      ],
+      [
+        "duck",
+        "Who flies towards the swing?",
+        "Wer fliegt zur Schaukel?"
+      ],
+      [
+        "fox",
+        "Who has a white tail tip?",
+        "Wer hat eine weiße Schwanzspitze?"
+      ],
+      [
+        "bunny",
+        "Who peeks from behind the trunk?",
+        "Wer schaut hinter dem Stamm hervor?"
+      ],
+      [
+        "mouse",
+        "Who sits above the fox?",
+        "Wer sitzt über dem Fuchs?"
+      ],
+      [
+        "lion",
+        "Who has a red mane?",
+        "Wer hat eine rote Mähne?"
+      ],
+      [
+        "bunny",
+        "Who tugs at the blanket?",
+        "Wer zieht an der Decke?"
+      ],
+      [
+        "mouse",
+        "Who sits on someone’s head?",
+        "Wer sitzt jemandem auf dem Kopf?"
+      ],
+      [
+        "lion",
+        "Who sleeps on a white pillow?",
+        "Wer schläft auf einem weißen Kissen?"
+      ],
+      [
+        "bear",
+        "Who holds the book?",
+        "Wer hält das Buch?"
+      ],
+      [
+        "duck",
+        "Who spreads its yellow wings?",
+        "Wer breitet gelbe Flügel aus?"
+      ],
+      [
+        "fox",
+        "Who carries a mouse?",
+        "Wer trägt eine Maus?"
+      ]
+    ]
+  },
+  "ball": {
+    "pattern": 17,
+    "art": [
+      "sunskirt",
+      "seasilk"
+    ],
+    "en": [
+      "The ball at the edge of the sea",
+      "The sun and the sea are dancing. The mice need a shape for each patch.",
+      "Find the same shape. It may be bigger, smaller, turned or another colour."
+    ],
+    "de": [
+      "Der Ball am Meer",
+      "Sonne und Meer tanzen. Die Mäuse brauchen für jeden Flicken eine Vorlage.",
+      "Finde dieselbe Form. Sie kann größer, kleiner, gedreht oder andersfarbig sein."
+    ]
+  },
+  "guests": {
+    "pattern": 3,
+    "art": [
+      "paperlights",
+      "skywhale"
+    ],
+    "en": [
+      "Gifts for the guests",
+      "The girls dance with a panda under the lanterns. Out at sea, the fish want gifts too.",
+      "One tulip for each bee, one shell for each fish. Find just as many."
+    ],
+    "de": [
+      "Geschenke für die Gäste",
+      "Die Mädchen tanzen mit dem Panda. Auf dem Meer wollen auch die Fische Geschenke.",
+      "Jede Biene bekommt eine Tulpe, jeder Fisch eine Muschel. Finde genauso viele."
+    ]
+  },
+  "windows": {
+    "pattern": 30,
+    "art": [
+      "houses1",
+      "houses2"
+    ],
+    "en": [
+      "Nine little windows",
+      "Every little house has nine windows. The princess is where the light is on.",
+      "Find the map with the star in the same window."
+    ],
+    "de": [
+      "Neun kleine Fenster",
+      "Jedes Häuschen hat neun Fenster. Wo Licht brennt, ist die Prinzessin.",
+      "Auf welcher Karte ist der Stern im selben Fenster?"
+    ]
+  },
+  "pillows": {
+    "pattern": 1,
+    "art": [
+      "fireflies",
+      "flurry"
+    ],
+    "en": [
+      "The pillow spell",
+      "Nia waves a hand. Her pillows fly up to catch the stars.",
+      "Find the die with as many dots as raised fingers or stars."
+    ],
+    "de": [
+      "Der Kissenzauber",
+      "Nia winkt. Ihre Kissen fliegen los und fangen Sterne.",
+      "Welcher Würfel zeigt so viele Punkte wie ausgestreckte Finger oder Sterne?"
+    ],
+    "story": {
+      "en": [
+        "“Can we have a light to sleep by?” asks the unicorn. Nia lifts her hand. The lanterns wake up.",
+        "A feather floats past her nose. “Too bright!” she yawns. The pillows float away with the light."
+      ],
+      "de": [
+        "„Hast du ein Nachtlicht für uns?“, fragt das Einhorn. Nia hebt die Hand. Die Lampions leuchten auf.",
+        "Eine Feder schwebt vorbei. „Zu hell!“, gähnt Nia. Die Kissen schweben mit dem Licht davon."
+      ]
+    }
+  },
+  "rhymes": {
+    "pattern": 14,
+    "art": [
+      "roof",
+      "quay"
+    ],
+    "art_de": [
+      "tisch",
+      "zahn"
+    ],
+    "en": [
+      "A spoon for the moon",
+      "The cat conducts, the bear drums. Everything is looking for its rhyme.",
+      "Say what is beside the number. Which picture below rhymes with it?"
+    ],
+    "de": [
+      "Ein Haus für die Maus",
+      "Die Maus tanzt, der Affe hisst die Fahne. Und alles sucht seinen Reim.",
+      "Sag, was bei der Nummer ist. Welches Bild unten reimt sich darauf?"
+    ],
+    "rhymes_en": [
+      [
+        "cat",
+        "hat"
+      ],
+      [
+        "star",
+        "car"
+      ],
+      [
+        "goat",
+        "boat"
+      ],
+      [
+        "moon",
+        "spoon"
+      ],
+      [
+        "bear",
+        "pear"
+      ],
+      [
+        "fox",
+        "box"
+      ],
+      [
+        "snake",
+        "cake"
+      ],
+      [
+        "clock",
+        "sock"
+      ],
+      [
+        "mouse",
+        "house"
+      ],
+      [
+        "duck",
+        "truck"
+      ],
+      [
+        "whale",
+        "snail"
+      ],
+      [
+        "bee",
+        "tree"
+      ]
+    ],
+    "rhymes_de": [
+      [
+        "Hase",
+        "Nase"
+      ],
+      [
+        "Tisch",
+        "Fisch"
+      ],
+      [
+        "Hund",
+        "Mund"
+      ],
+      [
+        "Schuh",
+        "Kuh"
+      ],
+      [
+        "Maus",
+        "Haus"
+      ],
+      [
+        "Fliege",
+        "Ziege"
+      ],
+      [
+        "Zahn",
+        "Hahn"
+      ],
+      [
+        "Zitrone",
+        "Melone"
+      ],
+      [
+        "Socke",
+        "Glocke"
+      ],
+      [
+        "Affe",
+        "Giraffe"
+      ],
+      [
+        "Schal",
+        "Wal"
+      ],
+      [
+        "Fahne",
+        "Banane"
+      ]
+    ]
+  },
+  "balloons": {
+    "pattern": 7,
+    "art": [
+      "balloons1",
+      "balloons2"
+    ],
+    "en": [
+      "High in the sky",
+      "Two passengers share each basket. Each has a spotty balloon. They fly on into the night.",
+      "Which animal has more spots on its balloon?"
+    ],
+    "de": [
+      "Hoch hinaus",
+      "Immer zwei Tiere teilen sich einen Korb. Jedes hat einen gepunkteten Ballon. Sie fliegen in die Nacht.",
+      "Welches Tier hat mehr Punkte auf seinem Ballon?"
+    ]
+  },
+  "tents": {
+    "pattern": 9,
+    "art": [
+      "tents1",
+      "tents2"
+    ],
+    "en": [
+      "Who is still up?",
+      "Everyone has gone to bed. But nobody has put the light out.",
+      "Whose shadow is that? Find the animal."
+    ],
+    "de": [
+      "Wer ist noch wach?",
+      "Alle liegen schon im Bett. Nur das Licht hat keiner ausgemacht.",
+      "Wem gehört der Schatten? Finde das Tier."
+    ]
+  },
+  "drums": {
+    "pattern": 10,
+    "art": [
+      "nutcracker",
+      "ballet"
+    ],
+    "en": [
+      "The wind-up ballet",
+      "Each drum shows how many beats it wants.",
+      "Clap once for each dot. Find the hands with that many raised fingers."
+    ],
+    "de": [
+      "Das Ballett zum Aufziehen",
+      "Auf jeder Trommel steht, wie oft sie klingen will.",
+      "Klatsch für jeden Punkt einmal. Welche Hände strecken genauso viele Finger aus?"
+    ],
+    "story": {
+      "en": [
+        "The toys won’t move. “They need winding up,” says Nia. Luckily she has brought the big key.",
+        "The bear tries a drum. Tum! A foot flies up. Tum tum! Now everybody’s dancing."
+      ],
+      "de": [
+        "Die Spielsachen rühren sich nicht. „Die muss man aufziehen“, sagt Nia. Zum Glück hat sie den großen Schlüssel dabei.",
+        "Der Bär probiert eine Trommel. Bumm! Ein Bein fliegt hoch. Bumm, bumm! Jetzt tanzen alle."
+      ]
+    }
+  },
+  "toyshop": {
+    "pattern": 2,
+    "art": [
+      "birds",
+      "sledblocks"
+    ],
+    "en": [
+      "Escape from the toy shop",
+      "The little birds roll out of the door. The letter blocks race down the hill!",
+      "Find the very same capital letter."
+    ],
+    "de": [
+      "Ausbruch aus dem Spielzeugladen",
+      "Die Vögel rollen zur Tür hinaus. Die Buchstabenklötze rodeln den Hügel hinunter!",
+      "Finde genau denselben Großbuchstaben."
+    ],
+    "order": [
+      4,
+      0,
+      9,
+      7,
+      3,
+      11,
+      8,
+      2,
+      6,
+      5,
+      1,
+      10
+    ]
+  },
+  "pearls": {
+    "pattern": 15,
+    "art": [
+      "shells",
+      "queen"
+    ],
+    "en": [
+      "The queen’s comb",
+      "The queen’s string of pearls has snapped. There are pearls everywhere!",
+      "Count the pearls in one group. Find the number."
+    ],
+    "de": [
+      "Der Kamm der Königin",
+      "Die Perlenkette der Königin ist gerissen. Überall sind Perlen!",
+      "Zähle die Perlen in einer Gruppe. Finde die Zahl."
+    ],
+    "story": {
+      "en": [
+        "The pearls have rolled into the shells. “Are these all of them?” asks the little mermaid. Nia shakes her head.",
+        "The queen sits very still. Nia combs out the pearls. The octopus is ready with a box."
+      ],
+      "de": [
+        "Die Perlen sind in die Muscheln gekullert. „Sind das alle?“, fragt die kleine Meerjungfrau. Nia schüttelt den Kopf.",
+        "Die Königin hält ganz still. Nia kämmt die Perlen aus. Der Krake wartet schon mit einer Schachtel."
+      ]
+    }
+  },
+  "seek": {
+    "pattern": 12,
+    "art": [
+      "kitchen",
+      "yard"
+    ],
+    "en": [
+      "Hide-and-seek at Grandma’s",
+      "Nia counts to ten. Suddenly it is very quiet.",
+      "Listen to one question. Find the animal in the picture, then below."
+    ],
+    "de": [
+      "Verstecken bei Oma",
+      "Nia zählt bis zehn. Auf einmal ist es ganz still.",
+      "Hör dir eine Frage an. Such das Tier erst im Bild, dann unten."
+    ],
+    "questions": [
+      [
+        "cat",
+        "Who is under the table?",
+        "Wer sitzt unter dem Tisch?"
+      ],
+      [
+        "mouse",
+        "Who is in the soup pot?",
+        "Wer sitzt im Suppentopf?"
+      ],
+      [
+        "duck",
+        "Who is between the chairs?",
+        "Wer steht zwischen den Stühlen?"
+      ],
+      [
+        "owl",
+        "Who is on top of the cupboard?",
+        "Wer sitzt oben auf dem Schrank?"
+      ],
+      [
+        "bunny",
+        "Who is behind the curtain?",
+        "Wer steckt hinter dem Vorhang?"
+      ],
+      [
+        "hedgehog",
+        "Who is in the basket?",
+        "Wer sitzt im Korb?"
+      ],
+      [
+        "duck",
+        "Who is on the roof?",
+        "Wer steht auf dem Dach?"
+      ],
+      [
+        "bunny",
+        "Who is between the flowerpots?",
+        "Wer sitzt zwischen den Blumentöpfen?"
+      ],
+      [
+        "cat",
+        "Who is behind the tree?",
+        "Wer steckt hinter dem Baum?"
+      ],
+      [
+        "hedgehog",
+        "Who is in the wheelbarrow?",
+        "Wer sitzt in der Schubkarre?"
+      ],
+      [
+        "owl",
+        "Who is in front of the gate?",
+        "Wer steht vor dem Tor?"
+      ],
+      [
+        "mouse",
+        "Who is under the bench?",
+        "Wer sitzt unter der Bank?"
+      ]
+    ]
+  },
+  "acrobats": {
+    "pattern": 19,
+    "art": [
+      "wirewalk",
+      "trapeze"
+    ],
+    "en": [
+      "The wooden acrobats",
+      "Nia and the unicorn watch from the ring. Up high, every wooden acrobat holds up a number.",
+      "Read the number on each board. Find that many cookies or balloons."
+    ],
+    "de": [
+      "Die Holzartisten",
+      "Nia und das Einhorn schauen aus der Manege zu. Oben hält jeder Holzartist eine Zahl hoch.",
+      "Lies die Zahl auf dem Schild. Finde genauso viele Kekse oder Luftballons."
+    ]
+  },
+  "picnic": {
+    "pattern": 39,
+    "art": [
+      "picnic",
+      "daisy"
+    ],
+    "art_de": [
+      "bears",
+      "picparty"
+    ],
+    "en": [
+      "Runaway picnic",
+      "The fox brings a gift, the dog a cat. The mouse takes the cookie, the bunny the doughnut!",
+      "Say each name aloud. Find the letter for the first sound."
+    ],
+    "de": [
+      "Picknick auf der Flucht",
+      "Wer reitet denn da auf dem Bären? Und aus dem Geschenk springt eine Torte!",
+      "Sag, wie das Bild bei jeder Nummer heißt. Finde den Buchstaben zum ersten Laut."
+    ],
+    "order_en": [
+      2,
+      5,
+      4,
+      0,
+      1,
+      3,
+      6,
+      7,
+      9,
+      8,
+      10,
+      11
+    ],
+    "order_de": [
+      3,
+      2,
+      1,
+      5,
+      0,
+      4,
+      10,
+      11,
+      9,
+      7,
+      8,
+      6
+    ]
+  },
+  "necklaces": {
+    "pattern": 0,
+    "art": [
+      "hoard1",
+      "hoard2"
+    ],
+    "en": [
+      "The dragon’s necklace",
+      "“Which one suits me?” asks the dragon. He has only one neck, but a very long one.",
+      "Two pictures take turns on each string. Which one comes next?"
+    ],
+    "de": [
+      "Die Drachenkette",
+      "„Welche steht mir?“, fragt der Drache. Er hat nur einen Hals, aber einen sehr langen.",
+      "An jeder Schnur wechseln sich zwei Anhänger ab. Welcher kommt als Nächstes?"
+    ]
+  },
+  "lilypads": {
+    "pattern": 4,
+    "art": [
+      "lake1",
+      "lake2"
+    ],
+    "en": [
+      "Across the lily pads",
+      "In the morning the frog hops across the lake. In the evening he hops back.",
+      "Start at the flag. The first leaf is one. Which leaf is the frog on?"
+    ],
+    "de": [
+      "Über die Seerosen",
+      "Morgens hüpft der Frosch über den See. Abends hüpft er zurück.",
+      "Fang an der Fahne an. Das erste Blatt ist eins. Auf welchem Blatt sitzt der Frosch?"
+    ]
+  },
+  "kites": {
+    "pattern": 24,
+    "art": [
+      "kite",
+      "gust"
+    ],
+    "en": [
+      "Letters on the loose",
+      "The dog is about to sneeze! Nia needs letters for a gift, a cookie and a bunny.",
+      "Say the sound for the letter. Which picture name begins that way?"
+    ],
+    "de": [
+      "Buchstaben im Wind",
+      "Gleich niest der Hund! Dann fliegen alle Buchstaben davon.",
+      "Sprich den Laut zum Buchstaben. Welches Wort fängt so an?"
+    ],
+    "order_en": [
+      5,
+      0,
+      4,
+      2,
+      1,
+      3,
+      10,
+      6,
+      11,
+      9,
+      7,
+      8
+    ],
+    "order_de": [
+      2,
+      0,
+      4,
+      5,
+      1,
+      3,
+      10,
+      7,
+      11,
+      9,
+      6,
+      8
+    ]
+  },
+  "carts": {
+    "pattern": 43,
+    "art": [
+      "carts1",
+      "carts2"
+    ],
+    "en": [
+      "The topsy-turvy race",
+      "In this race, fewer spots win!",
+      "Which animal has fewer spots on its sign? Count both."
+    ],
+    "de": [
+      "Das verkehrte Rennen",
+      "Bei diesem Rennen gewinnt, wer weniger Punkte hat.",
+      "Welches Tier hat weniger Punkte auf seinem Schild? Zähle beide."
+    ]
+  },
+  "helpers": {
+    "pattern": 22,
+    "art": [
+      "mishaps1",
+      "mishaps2"
+    ],
+    "en": [
+      "Quick, help!",
+      "What a morning! Nothing works. And lunchtime is no better.",
+      "What would help? Find it below."
+    ],
+    "de": [
+      "Schnell, hilf mir!",
+      "So ein Morgen! Nichts klappt. Und mittags geht es gleich weiter.",
+      "Was hilft hier? Finde es unten."
+    ]
+  },
+  "farm": {
+    "pattern": 23,
+    "art": [
+      "pond3",
+      "farm"
+    ],
+    "en": [
+      "Count us too!",
+      "By the pond and on the farm, nobody wants to be forgotten.",
+      "What is beside the number? How many of them are in the picture?"
+    ],
+    "de": [
+      "Zählt uns mit!",
+      "Am Teich und auf dem Hof will keiner vergessen werden.",
+      "Was ist bei der Nummer? Wie viele davon sind im Bild?"
+    ]
+  },
+  "igloo": {
+    "pattern": 20,
+    "art": [
+      "vowelsA_en",
+      "vowelsB_en"
+    ],
+    "art_de": [
+      "vowelsA_de",
+      "vowelsB_de"
+    ],
+    "en": [
+      "An umbrella for the igloo",
+      "The octopus keeps the snow off. Down by the river, the dog tugs at the underpants.",
+      "Say each name aloud. Find the letter for the first sound."
+    ],
+    "de": [
+      "Oma im Iglu",
+      "Der Affe reicht dem Esel eine Orange. Im Schnee winkt Oma aus dem Iglu.",
+      "Sag, wie das Bild bei jeder Nummer heißt. Finde den Buchstaben zum ersten Laut."
+    ],
+    "vowels_en": [
+      [
+        "umbrella",
+        "moon",
+        "apple",
+        "octopus",
+        "egg",
+        "igloo"
+      ],
+      [
+        "otter",
+        "sun",
+        "elephant",
+        "dog",
+        "underpants",
+        "ant"
+      ]
+    ],
+    "vowels_de": [
+      [
+        "Uhr",
+        "Igel",
+        "Mond",
+        "Affe",
+        "Orange",
+        "Esel"
+      ],
+      [
+        "Elefant",
+        "Ufo",
+        "Oma",
+        "Ameise",
+        "Sonne",
+        "Iglu"
+      ]
+    ]
+  },
+  "umbrellas": {
+    "pattern": 26,
+    "art": [
+      "umbrellas1",
+      "umbrellas2"
+    ],
+    "en": [
+      "Umbrella weather",
+      "It is pouring. Two by two, the animals find a dry spot.",
+      "Which animal has the larger number on its umbrella?"
+    ],
+    "de": [
+      "Regenschirmwetter",
+      "Es gießt. Immer zwei Tiere suchen sich zusammen ein trockenes Plätzchen.",
+      "Welches Tier hat die größere Zahl auf seinem Schirm?"
+    ]
+  },
+  "washing": {
+    "pattern": 25,
+    "art": [
+      "fields",
+      "seaside"
+    ],
+    "en": [
+      "Washing day in the sky",
+      "Who hung that up? Three things on every line belong together.",
+      "Which one does not belong?"
+    ],
+    "de": [
+      "Waschtag im Himmel",
+      "Wer hat das denn aufgehängt? Drei Dinge an jeder Leine gehören zusammen.",
+      "Was gehört nicht dazu?"
+    ]
+  },
+  "cocoa": {
+    "pattern": 21,
+    "art": [
+      "cocoa",
+      "cocoa2"
+    ],
+    "en": [
+      "A spoonful of sky",
+      "The moon wants one more sweet in every cup.",
+      "Find the same kind of sweet, with one more than you see now."
+    ],
+    "de": [
+      "Ein Löffel Himmel",
+      "Der Mond möchte in jeder Tasse noch eine Süßigkeit.",
+      "Finde die gleiche Sorte, aber eine mehr, als du jetzt siehst."
+    ],
+    "story": {
+      "en": [
+        "“One more for me, please,” says a little voice. Nia looks into the cups. Nobody there.",
+        "“Up here!” calls the moon. “And a spoon with a very long handle, if you have one.”"
+      ],
+      "de": [
+        "„Für mich noch eins, bitte“, sagt eine leise Stimme. Nia schaut in die Tassen. Niemand da.",
+        "„Hier oben!“, ruft der Mond. „Und einen Löffel mit einem ganz langen Stiel, wenn du einen hast.“"
+      ]
+    }
+  },
+  "partners": {
+    "pattern": 29,
+    "art": [
+      "sails",
+      "nests"
+    ],
+    "en": [
+      "Post by water and by air",
+      "Every letter is looking for its partner.",
+      "Find the lowercase letter for each capital, and the capital for each lowercase letter."
+    ],
+    "de": [
+      "Wasserpost und Luftpost",
+      "Jeder Buchstabe sucht seinen Partner.",
+      "Finde zum großen Buchstaben den kleinen und zum kleinen den großen."
+    ],
+    "story": {
+      "en": [
+        "“Don’t get wet,” Nia tells the paper boats. A wave rises up on its tiptoes.",
+        "“I need a bigger plane,” says Nia. The birdhouses have ordered half an alphabet."
+      ],
+      "de": [
+        "„Werdet nicht nass!“, ruft Nia den Papierbooten zu. Eine Welle stellt sich auf die Zehenspitzen.",
+        "„Ich brauche ein größeres Flugzeug“, sagt Nia. Die Vogelhäuschen haben ein halbes Alphabet bestellt."
+      ]
+    },
+    "order": [
+      7,
+      1,
+      6,
+      0,
+      11,
+      8,
+      9,
+      10,
+      5,
+      4,
+      2,
+      3
+    ]
+  },
+  "mice": {
+    "pattern": 6,
+    "art": [
+      "pancakes",
+      "tarts"
+    ],
+    "en": [
+      "The hungry mice",
+      "The bear has baked again. A mouse takes one berry from every pancake and every tart.",
+      "The mouse takes one. How many will be left?"
+    ],
+    "de": [
+      "Die hungrigen Mäuse",
+      "Der Bär hat wieder gebacken. Eine Maus nimmt von jedem Pfannkuchen und Törtchen eine Beere.",
+      "Eine Maus nimmt eine weg. Wie viele bleiben übrig?"
+    ]
+  },
+  "pear": {
+    "pattern": 16,
+    "art": [
+      "rescuegoat",
+      "pizza"
+    ],
+    "art_de": [
+      "beachwhale",
+      "strawberry"
+    ],
+    "en": [
+      "Catch that pear!",
+      "One splash at the rocks, one clang at the café. Who nearly dropped the pizza?",
+      "Say each name aloud. Find the letter for the first sound."
+    ],
+    "de": [
+      "Besuch zum Tee",
+      "Der Hase reitet auf dem Löwen, der Löwe auf dem Wal. Und wer ist in der Tasse gelandet?",
+      "Sag, wie das Bild bei jeder Nummer heißt. Finde den Buchstaben zum ersten Laut."
+    ],
+    "order_en": [
+      2,
+      1,
+      5,
+      0,
+      4,
+      3,
+      11,
+      8,
+      6,
+      9,
+      7,
+      10
+    ],
+    "order_de": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      11,
+      6,
+      8,
+      9,
+      10
+    ]
+  },
+  "tenframe": {
+    "pattern": 11,
+    "art": [
+      "chests1",
+      "chests2"
+    ],
+    "en": [
+      "Treasure on board",
+      "The gold travels by ship. Each chest has ten places, five in a row.",
+      "How many coins are in the chest? Find the number."
+    ],
+    "de": [
+      "Schatz an Bord",
+      "Das Gold reist mit dem Schiff. Jede Truhe hat zehn Plätze, fünf in jeder Reihe.",
+      "Wie viele Goldstücke sind in der Truhe? Finde die Zahl."
+    ]
+  },
+  "lights": {
+    "pattern": 40,
+    "art": [
+      "tent",
+      "plume"
+    ],
+    "en": [
+      "Lights out!",
+      "Two kinds of lights take turns on every string. Two of them have gone out.",
+      "Which two lights are missing, from left to right?"
+    ],
+    "de": [
+      "Licht aus!",
+      "An jeder Schnur wechseln sich zwei Sorten Lichter ab. Zwei sind ausgegangen.",
+      "Welche beiden Lichter fehlen, von links nach rechts?"
+    ]
+  },
+  "fairies": {
+    "pattern": 48,
+    "art": [
+      "fairyrink",
+      "fairyglade"
+    ],
+    "en": [
+      "The ice fairies’ waltz",
+      "The ice fairies dance above the rink and in the glade. Each has sewn jewels onto her wings.",
+      "Count the jewels on both wings. Find the same jewel with that number."
+    ],
+    "de": [
+      "Der Walzer der Eisfeen",
+      "Die Eisfeen tanzen. Auf ihre Flügel haben sie Herzen, Sterne und Steine genäht.",
+      "Wie viele sind es auf beiden Flügeln zusammen? Finde das gleiche Bild mit der Zahl."
+    ]
+  },
+  "cablecar": {
+    "pattern": 31,
+    "art": [
+      "cablecar",
+      "cablecar2"
+    ],
+    "en": [
+      "The half-name cable car",
+      "Only the start of most names fits on the boards.",
+      "Read the letters together. Which name starts like that?"
+    ],
+    "de": [
+      "Die Seilbahn der halben Namen",
+      "Auf die Schilder passen nur die Wortanfänge.",
+      "Lies die Buchstaben zusammen. Welches Wort beginnt so?"
+    ],
+    "story": {
+      "en": [
+        "Nia’s friends want to ride up the mountain. Every gondola is waiting for its passenger.",
+        "At the top there is snow. The fox checks every board. Most names only fit halfway."
+      ],
+      "de": [
+        "Nias Freunde wollen mit der Seilbahn auf den Berg. Jede Gondel wartet auf ihren Fahrgast.",
+        "Oben liegt Schnee. Der Fuchs prüft jedes Schild. Die meisten Namen passen nur zur Hälfte darauf."
+      ]
+    },
+    "starts_en": [
+      [
+        "cat",
+        "CA"
+      ],
+      [
+        "pig",
+        "PI"
+      ],
+      [
+        "bird",
+        "BIR"
+      ],
+      [
+        "crab",
+        "CR"
+      ],
+      [
+        "panda",
+        "PA"
+      ],
+      [
+        "bee",
+        "BEE"
+      ],
+      [
+        "clock",
+        "CL"
+      ],
+      [
+        "banana",
+        "BA"
+      ],
+      [
+        "pear",
+        "PE"
+      ],
+      [
+        "cup",
+        "CU"
+      ],
+      [
+        "bunny",
+        "BU"
+      ],
+      [
+        "princess",
+        "PR"
+      ]
+    ],
+    "starts_de": [
+      [
+        "Hund",
+        "HU"
+      ],
+      [
+        "Boot",
+        "BO"
+      ],
+      [
+        "Mond",
+        "MO"
+      ],
+      [
+        "Hase",
+        "HA"
+      ],
+      [
+        "Melone",
+        "ME"
+      ],
+      [
+        "Ball",
+        "BA"
+      ],
+      [
+        "Muschel",
+        "MU"
+      ],
+      [
+        "Herz",
+        "HE"
+      ],
+      [
+        "Bus",
+        "BU"
+      ],
+      [
+        "Maus",
+        "MAU"
+      ],
+      [
+        "Biene",
+        "BIE"
+      ],
+      [
+        "Honig",
+        "HO"
+      ]
+    ]
+  },
+  "boats": {
+    "pattern": 13,
+    "art": [
+      "boats1",
+      "boats2"
+    ],
+    "en": [
+      "Hiding below deck",
+      "There are always five on board. Some of them are hiding.",
+      "How many are hiding? Find the same animal with that number."
+    ],
+    "de": [
+      "Versteckt unter Deck",
+      "An Bord sind immer fünf. Einige haben sich versteckt.",
+      "Wie viele sind versteckt? Finde das gleiche Tier mit dieser Zahl."
+    ]
+  },
+  "riddles": {
+    "pattern": 27,
+    "art": [
+      "puppies",
+      "monsters"
+    ],
+    "en": [
+      "Who am I?",
+      "They all look the same. Well, almost!",
+      "Listen to one riddle. Find who it is in the picture, then below."
+    ],
+    "de": [
+      "Wer bin ich?",
+      "Alle sehen gleich aus. Na ja, fast!",
+      "Hör dir ein Rätsel an. Such erst im Bild, dann unten."
+    ],
+    "questions": [
+      [
+        "scarf",
+        "I have a scarf, but no hat and no umbrella.",
+        "Ich habe einen Schal, aber keinen Hut und keinen Schirm."
+      ],
+      [
+        "hatumbrella",
+        "I have a hat and an umbrella.",
+        "Ich habe einen Hut und einen Schirm."
+      ],
+      [
+        "hat",
+        "I have a hat, but no scarf and no umbrella.",
+        "Ich habe einen Hut, aber keinen Schal und keinen Schirm."
+      ],
+      [
+        "scarfumbrella",
+        "I have a scarf and an umbrella.",
+        "Ich habe einen Schal und einen Schirm."
+      ],
+      [
+        "hatscarf",
+        "I have a hat and a scarf.",
+        "Ich habe einen Hut und einen Schal."
+      ],
+      [
+        "umbrella",
+        "I have an umbrella, but no hat and no scarf.",
+        "Ich habe einen Schirm, aber keinen Hut und keinen Schal."
+      ],
+      [
+        "three",
+        "I have three eyes, but no wings.",
+        "Ich habe drei Augen, aber keine Flügel."
+      ],
+      [
+        "onehorns",
+        "I have one eye and two horns.",
+        "Ich habe ein Auge und zwei Hörner."
+      ],
+      [
+        "twotail",
+        "I have two eyes and a long tail.",
+        "Ich habe zwei Augen und einen langen Schwanz."
+      ],
+      [
+        "one",
+        "I have one eye, but no horns.",
+        "Ich habe ein Auge, aber keine Hörner."
+      ],
+      [
+        "threewings",
+        "I have three eyes and two wings.",
+        "Ich habe drei Augen und zwei Flügel."
+      ],
+      [
+        "two",
+        "I have two eyes, but no tail.",
+        "Ich habe zwei Augen, aber keinen Schwanz."
+      ]
+    ]
+  },
+  "hop": {
+    "pattern": 34,
+    "art": [
+      "lawn",
+      "ice"
+    ],
+    "en": [
+      "Roll and hop",
+      "The die says how far to go. First over the lawn, then across the ice.",
+      "The next stone is hop one. On which number does the animal land?"
+    ],
+    "de": [
+      "Würfeln und hüpfen",
+      "Der Würfel sagt, wie weit es geht. Erst über den Rasen, dann übers Eis.",
+      "Der nächste Stein ist Hüpfer eins. Auf welcher Zahl landet das Tier?"
+    ]
+  },
+  "nightpost": {
+    "pattern": 32,
+    "art": [
+      "hilly",
+      "treedoors"
+    ],
+    "en": [
+      "The night post",
+      "Behind every door, someone is waiting for a very strange parcel.",
+      "Read the whole word on the sign. Find the picture."
+    ],
+    "de": [
+      "Treppauf, treppab",
+      "Hinter jeder Tür wartet jemand auf ein seltsames Paket.",
+      "Lies das ganze Wort auf dem Schild. Finde das Bild."
+    ],
+    "story": {
+      "en": [
+        "Up the steps, down the hill. Nia knocks on one door after another. Still more to go!",
+        "Up in the old tree, the lanterns are lit. “Over here! Didn’t you see the address? Treetop Lane!”"
+      ],
+      "de": [
+        "Die Stufen hinauf, den Hügel hinunter. Nia klopft an eine Tür nach der anderen. Ein paar fehlen noch.",
+        "Oben im alten Baum brennen die Laternen. „Hier! Hast du die Adresse nicht gelesen? Baumwipfelweg!“"
+      ]
+    },
+    "words_en": [
+      "car",
+      "tree",
+      "pig",
+      "clock",
+      "tulip",
+      "cat",
+      "truck",
+      "cloud",
+      "pie",
+      "train",
+      "turtle",
+      "cap"
+    ],
+    "words_de": [
+      "Wolf",
+      "Hut",
+      "Ball",
+      "Zelt",
+      "Sofa",
+      "Huhn",
+      "Baum",
+      "Wolke",
+      "Zebra",
+      "Hund",
+      "Wolle",
+      "Sonne"
+    ]
+  },
+  "wings": {
+    "pattern": 28,
+    "art": [
+      "wings1",
+      "wings2"
+    ],
+    "en": [
+      "Mirror wings",
+      "It is getting dark. The moon shines on just one wing of each butterfly.",
+      "Both wings match, as in a mirror. Look at the spots. Which wing is in the dark?"
+    ],
+    "de": [
+      "Spiegelflügel",
+      "Es wird dunkel. Der Mond scheint bei jedem Schmetterling nur auf einen Flügel.",
+      "Beide Flügel sind gleich, wie im Spiegel. Schau auf die Punkte. Welcher liegt im Dunkeln?"
+    ]
+  },
+  "farmyard": {
+    "pattern": 35,
+    "art": [
+      "ink",
+      "race"
+    ],
+    "art_de": [
+      "brass",
+      "keeper"
+    ],
+    "en": [
+      "Ink in the farmyard",
+      "The pig in the cap has a giant pen, the cat has a hat. Indoors, a toy race is on.",
+      "Name the thing at each number. Find its whole word."
+    ],
+    "de": [
+      "Buswäsche vor dem Anpfiff",
+      "Der Bär fährt zum Fußballspiel. Aber erst muss der Bus gewaschen werden!",
+      "Sag das Wort zum Bild bei der Nummer. Finde das ganze Wort."
+    ],
+    "order_en": [
+      0,
+      4,
+      5,
+      1,
+      3,
+      2,
+      6,
+      8,
+      7,
+      11,
+      9,
+      10
+    ],
+    "order_de": [
+      2,
+      4,
+      1,
+      0,
+      3,
+      5,
+      7,
+      6,
+      8,
+      11,
+      9,
+      10
+    ]
+  },
+  "bells": {
+    "pattern": 5,
+    "art": [
+      "orchard",
+      "belfry"
+    ],
+    "en": [
+      "Bells for two",
+      "Nia rings first. The fox takes the second turn.",
+      "Show the first number on one hand, the second on the other. How many fingers?"
+    ],
+    "de": [
+      "Glocken für zwei",
+      "Erst läutet Nia, dann der Fuchs.",
+      "Zeig die erste Zahl an einer Hand, die zweite an der anderen. Wie viele Finger sind es?"
+    ],
+    "story": {
+      "en": [
+        "“You go first,” says the fox. Somewhere in the distance a bell answers.",
+        "Nia pulls the rope, the fox pulls too. Up they go! “Next time,” pants Nia, “something smaller.”"
+      ],
+      "de": [
+        "„Du zuerst“, sagt der Fuchs. In der Ferne antwortet eine Glocke.",
+        "Nia zieht am Seil, der Fuchs zieht mit. Schon fliegen sie! „Nächstes Mal was Kleineres“, keucht Nia."
+      ]
+    }
+  },
+  "dominoes": {
+    "pattern": 49,
+    "art": [
+      "tipping",
+      "stacked"
+    ],
+    "en": [
+      "Book dominoes",
+      "One book tips, and the others follow.",
+      "Some names start alike. Read to the end and choose the picture."
+    ],
+    "de": [
+      "Bücherdomino",
+      "Ein Buch kippt, die anderen hinterher.",
+      "Manche Wörter fangen gleich an. Lies bis zum Ende und finde das Bild."
+    ],
+    "story": {
+      "en": [
+        "“Don’t move!” cries Nia. The yellow book leans over to hear her better.",
+        "Thump. Thump. Thump. When the last book lands, the little bird has a new staircase."
+      ],
+      "de": [
+        "„Nicht bewegen!“, ruft Nia. Das gelbe Buch beugt sich zu ihr, um sie besser zu hören.",
+        "Plumps. Plumps. Plumps. Als das letzte Buch landet, hat der kleine Vogel eine neue Treppe."
+      ]
+    },
+    "words_en": [
+      "goat",
+      "snail",
+      "bed",
+      "horse",
+      "kite",
+      "shell",
+      "sheep",
+      "goal",
+      "house",
+      "snake",
+      "bee",
+      "kiwi"
+    ],
+    "words_de": [
+      "Hase",
+      "Auto",
+      "Biene",
+      "Maus",
+      "Hand",
+      "Tanne",
+      "Haus",
+      "Birne",
+      "Tasse",
+      "Auge",
+      "Hahn",
+      "Mais"
+    ]
+  }
+}
