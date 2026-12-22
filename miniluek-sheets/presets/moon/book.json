@@ -1,0 +1,105 @@
+{
+  "pyjamas": {
+    "en": ["The dragon’s pyjamas", "The dragon sneezed so hard the patches flew off his pyjamas. Nia has a needle.", "Which patch fits each hole?", "Snore very softly."],
+    "de": ["Der Drachenschlafanzug", "Der Drache hat alle Flicken vom Schlafanzug geniest! Nia holt Nadel und Faden.", "Welcher Flicken passt in welches Loch?", "Schnarch ganz leise."]
+  },
+  "berries": {
+    "en": ["The blueberry sneeze", "Achoo! The unicorn blew blueberries everywhere. Each little tart needs one berry.", "How many tarts can you decorate with the berries by each number?", "Sneeze like a unicorn."],
+    "de": ["Heidelbeeren im Flug", "Hatschi! Das Einhorn hat die Beeren weggepustet. Auf jedes Törtchen gehört eine.", "Schau auf eine Gruppe Beeren. Wo sind genau genug Törtchen?", "Nies wie ein Einhorn."],
+    "encore": {
+      "en": ["Lights out!", "The fireflies have stayed up too late. Each one needs a leaf for a bed.", "Which bunch has just enough leaves?", "Buzz, then go quiet."],
+      "de": ["Licht aus!", "Die Glühwürmchen sind müde. Jedes braucht ein Blatt als Bett.", "Wo sind genau genug Blätter?", "Summ immer leiser."]
+    }
+  },
+  "storm": {
+    "en": ["Letters overboard!", "A gust tore the little letters away from the big ones. Even the laundry is flying!", "Find each big letter’s little partner.", "Whistle up the wind."],
+    "de": ["Buchstaben über Bord!", "Der Wind hat die kleinen Buchstaben von den großen getrennt. Sogar die Wäsche fliegt!", "Finde zu jedem großen Buchstaben den kleinen.", "Pfeif wie der Wind."],
+    "encore": {
+      "en": ["Paper boats", "In the village by the river, little letters are waiting for their big ones to sail home.", "Find the little letter for each sail.", "Blow the boats home."],
+      "de": ["Papierschiffe", "Am Ufer warten die kleinen Buchstaben auf die großen. Da kommen die Schiffe!", "Finde den kleinen Buchstaben zu jedem Segel.", "Puste die Schiffe heim."]
+    }
+  },
+  "pond": {
+    "en": ["The frog king’s solo", "Nobody can hear the king sing. On each leaf the bug with more spots must hush.", "Who has more spots?", "Give a royal croak."],
+    "de": ["Der Froschkönig singt", "Keiner hört den König. Auf jedem Blatt muss das Tier mit mehr Punkten still sein.", "Wer hat mehr Punkte?", "Quak wie ein König."]
+  },
+  "bunks": {
+    "en": ["Pillow pirates", "A pillow fight on the night boat! Nia has one goodnight kiss for each pirate.", "Which bunk is each pirate in: top, middle or bottom?", "Blow a kiss."],
+    "de": ["Kissenpiraten", "Kissenschlacht auf dem Nachtschiff! Nia bringt jedem Piraten einen Gutenachtkuss.", "Wo schläft jeder Pirat: oben, in der Mitte oder unten?", "Wirf einen Kuss."],
+    "encore": {
+      "en": ["A room for a hoot", "A tiny hoot has flown out of each house. Send it back to its owl.", "Where in its house is the owl: top, middle or bottom?", "Hoot into your hands."],
+      "de": ["Post für die Eulen", "Aus jedem Haus ist ein kleines Huhu entwischt. Schick es zurück zu seiner Eule.", "Wo im Haus sitzt die Eule: oben, in der Mitte oder unten?", "Ruf in die Hände: Huhu!"]
+    }
+  },
+  "tower": {
+    "hint": {"en": "Agree on the six names in the guide before listening for sounds.", "de": "Einigt euch zuerst auf die sechs Tiernamen aus der Anleitung."},
+    "en": ["The whisper choir", "Six singers, one wobbling tower! Each may whisper just the first sound of its name.", "Name the animal. Which letter goes with its first sound?", "Whisper the names."],
+    "de": ["Der Flüsterchor", "Sechs Sänger, ein wackliger Turm! Jeder darf nur den ersten Laut seines Namens flüstern.", "Sag den Tiernamen. Welcher Buchstabe passt zum ersten Laut?", "Flüstere die Namen."],
+    "encore": {
+      "en": ["The singing tree", "The animals want to sing. Nia only has room in her jar for the first sound of each name.", "Name the animal. Which letter goes with its first sound?", "Whisper the names."],
+      "de": ["Der singende Baum", "Die Tiere wollen singen. In Nias Glas passt von jedem Namen nur der erste Laut.", "Sag den Tiernamen. Welcher Buchstabe passt zum ersten Laut?", "Flüstere die Namen."]
+    }
+  },
+  "peter": {
+    "en": ["Peter and the Wolf", "Even the wolf wants a solo. Tap your knee for a circle. Clap for a triangle.", "Play all three beats. Which strip sounds the same?", "Conduct the wolf!"],
+    "de": ["Peter und der Wolf", "Sogar der Wolf will ein Solo. Bei Kreisen aufs Knie patschen, bei Dreiecken klatschen.", "Spiel alle drei Schläge. Welche Folge klingt genauso?", "Dirigiere den Wolf!"]
+  },
+  "queen": {
+    "en": ["The mermaid’s pearls", "Snap! The necklace broke. Pearls have landed in the queen’s hair, on her fin, everywhere!", "Count the pearls in each group and find the number.", "Make a bubbly sound."],
+    "de": ["Die Perlen der Meerjungfrau", "Knacks! Die Kette ist gerissen. Sogar in den Haaren und auf der Flosse liegen Perlen!", "Zähl die Perlen jeder Gruppe und finde die Zahl.", "Lass es blubbern."],
+    "encore": {
+      "en": ["The mermaid’s bells", "The mermaid shakes a shell. Each pearl rings once. How many times will it ring?", "Count the pearls and find the number.", "Sing one tiny ding."],
+      "de": ["Die Muschelglocken", "Die Meerjungfrau schüttelt eine Muschel. Jede Perle klingelt einmal. Wie oft klingt es?", "Zähl die Perlen und finde die Zahl.", "Mach leise „Bimm!“"]
+    }
+  },
+  "escape": {
+    "en": ["The Nutcracker", "The toys have escaped! Read the big number by each toy to wind it up for the dance.", "Find the key with that many dots.", "Wind it up and twirl."],
+    "de": ["Der Nussknacker", "Die Spielzeuge sind ausgebüxt! Die große Zahl bei jeder Figur verrät, wie du sie aufziehst.", "Finde den Schlüssel mit so vielen Punkten.", "Aufziehen und tanzen!"],
+    "encore": {
+      "en": ["The Nutcracker", "The dancers have stopped! The number on each bauble tells Nia which key fits.", "Find the key with that many dots.", "Wind it up and twirl."],
+      "de": ["Der Nussknacker", "Die Tänzer stehen still! Die Zahl auf jeder Kugel verrät, welcher Schlüssel passt.", "Finde den Schlüssel mit so vielen Punkten.", "Aufziehen und tanzen!"]
+    }
+  },
+  "tea": {
+    "hint": {"en": "Read together. Pause at each badge for the child to find the word.", "de": "Lies vor und mach bei jeder Zahl eine Pause. Das Kind findet das passende Wort."},
+    "en": ["The feather slide", "The {1} wears a {2}. A {3} slides down the feather into the {4}!", "The {5} wobbles. Nia catches the {6}!", "Splash!"],
+    "de": ["Die Federrutsche", "Der {1} trägt einen {2}. Eine {3} rutscht die Feder hinunter in die {4}!", "Der {5} wackelt. Nia fängt den {6}!", "Platsch!"],
+    "encore": {
+      "en": ["The whale sneezes", "Achoo! Everything goes flying. Read the right word to call each one back.", "Which word belongs to each picture?", "Sneeze like a whale."],
+      "de": ["Der Wal muss niesen", "Hatschi! Alles fliegt durch die Luft. Lies die richtigen Wörter und ruf alle sechs zurück.", "Welches Wort gehört zu welchem Bild?", "Nies wie ein Wal."]
+    }
+  },
+  "sleepover": {
+    "en": ["Midnight cocoa", "Count the marshmallows you can see. Nia is about to add one more to each cup.", "How many will be in each cup then?", "Slurp very politely."],
+    "de": ["Mitternachtskakao", "Zähl die Marshmallows im Bild. Gleich gibt Nia in jede Tasse noch einen dazu.", "Wie viele sind dann in jeder Tasse?", "Schlürf ganz vornehm."]
+  },
+  "sky": {
+    "hint": {"en": "Try it first: lay a spoon and a fork. Copy the pair together, then let the child carry on.", "de": "Vorher: Löffel und Gabel hinlegen. Das Paar gemeinsam nachlegen, dann das Kind weitermachen lassen."},
+    "en": ["The blanket of night", "The bear knits the same pair again and again. Say the pair with him.", "Start at the number. Find a matching pair below.", "Yawn for the moon."],
+    "de": ["Die Decke der Nacht", "Der Eisbär strickt immer wieder dasselbe Paar. Sag die beiden Zeichen mit ihm.", "Fang bei der Zahl an. Wo siehst du unten das gleiche Paar?", "Gähne für den Mond."],
+    "encore": {
+      "en": ["The blanket of night", "A gust of wind has pulled the stitches apart! Say the pattern from the number.", "Which two stitches come next, in order?", "Yawn for the moon."],
+      "de": ["Die Decke der Nacht", "Ein Windstoß hat die Maschen auseinandergezogen! Sprich das Muster ab der Zahl mit.", "Welche zwei Maschen kommen als Nächstes?", "Gähne für den Mond."]
+    }
+  },
+  "palace": {
+    "hint": {"en": "Find the row first, then slide across to the window.", "de": "Sucht erst die Reihe, dann fahrt mit dem Finger bis zum Fenster."},
+    "en": ["The ice palace", "Nine princesses are singing. The six with numbers have wished for a shooting star.", "Which map puts the star in the numbered window?", "Make a wish."],
+    "de": ["Der Eispalast", "Neun Prinzessinnen singen. Die sechs mit einer Zahl wünschen sich eine Sternschnuppe.", "Auf welchem Plan ist der Stern im Fenster mit der Zahl?", "Wünsch dir etwas."]
+  },
+  "doors": {
+    "hint": {"en": "Read the wish before looking at the pictures. Open the doors in the big tree after the flip.", "de": "Lest den Wunsch, bevor ihr die Bilder anschaut. Öffnet nach dem Umdrehen die Türen im großen Baum."},
+    "en": ["The dream tree", "Everyone is asleep. Each sleeper has written a wish above their door.", "Read the sign. Which dream should Nia deliver?", "Knock very softly."],
+    "de": ["Der Traumbaum", "Alle schlafen. Über jeder Tür steht ein Wunsch für den Traum dieser Nacht.", "Lies das Schild. Welchen Traum bringt Nia?", "Klopf ganz leise."]
+  },
+  "wings": {
+    "hint": {"en": "Show each wing’s spots on a separate hand. Count all the fingers you’re holding up.", "de": "Zeigt die Punkte jeder Seite mit einer Hand. Zählt alle ausgestreckten Finger."},
+    "en": ["The butterfly dance", "The ice princess hears a tiny drum on each wing. Each spot makes one beat.", "How many spots are on both wings together?", "Drum with two fingers."],
+    "de": ["Der Schmetterlingstanz", "Die Eisprinzessin hört auf jedem Flügel eine kleine Trommel. Jeder Punkt ist ein Schlag.", "Wie viele Punkte haben beide Flügel zusammen?", "Trommle mit zwei Fingern."]
+  },
+  "belfry": {
+    "hint": {"en": "One hand for Nia, one for the fox. Say the sum aloud, for example “one plus one makes two”.", "de": "Eine Hand für Nia, eine für den Fuchs. Sagt die Aufgabe laut, etwa „Eins plus eins ist zwei“."},
+    "en": ["The midnight bells", "Nia rings each bell first, then the fox takes a turn. The two numbers tell you how often.", "Add the two numbers. How many rings altogether?", "Ring out the answer."],
+    "de": ["Die Mitternachtsglocken", "Erst läutet Nia, dann der Fuchs. Die erste Zahl gilt für Nia, die zweite für den Fuchs.", "Wie oft läuten die beiden zusammen?", "Läute die Antwort."]
+  }
+}
