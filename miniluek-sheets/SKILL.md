@@ -4,21 +4,107 @@ description: |
   Generate printable A4 worksheets for the miniLÜK control box in preschool mode (the open box
   lies on the sheet), each with a working control pattern. Use when someone wants their own
   miniLÜK exercises: counting, dice, fingers, comparing, numerals, number path, ten-frame,
-  one more, take-away, letters, first sounds, word beginnings, short words, AB patterns, shapes,
+  one more, addition to seven, take-away, letters, first sounds, short words, AB patterns, shapes,
   odd one out, places on a map, or any picture matching, themed with princesses, animals or
-  other pictures.
+  other pictures. Includes Nia’s Picture Atlas, six-turn games for a child and a grown-up, and the
+  shared-reading book Nia and the Flying Hat.
 ---
 
 # miniLÜK sheets
 
-Each sheet is one A4 landscape page: 12 numbered tasks on top, the answer grid at the bottom
+Each sheet is one A4 landscape page: numbered clues on top, the answer grid at the bottom
 under the clear lid (box hinge on the lower paper edge), the control pattern in between. The
-child puts tile *n* on the picture that answers task *n*, closes the box, turns it over, opens
-it and compares the tile backs with the printed pattern.
+child puts tile *n* on the picture that answers task *n*, closes the box, turns it over so that
+the hinge is at the top, opens it and compares the tile backs with the printed pattern. Only the
+two-player books use six adult tiles.
 
-## Commands
+Requires Python 3.9+ and Pillow. Run from this skill directory. Print A4 landscape at 100%.
+Always inspect the preview PNGs before handing over a PDF.
 
-Requires Python 3.9+ and Pillow (`pip install pillow`). Run from this skill directory.
+## Nia’s Picture Atlas
+
+Use the Atlas by default for illustrated twelve-tile play. `presets/atlas/research.md` lists what each
+page practises, what to try away from the page and the sources. The original course below still
+supports custom JSON.
+
+```bash
+python3 scripts/atlas.py --check
+python3 scripts/atlas.py -o Atlas-en.pdf --previews atlas/
+python3 scripts/atlas.py --language de --only 1,15,35 -o First-de.pdf
+python3 scripts/atlas.py --extras -o Atlas-HowTo-en.pdf
+```
+
+Forty pages in four steps of ten: look and count to six (1–10), first numerals and letters (11–20), up
+to ten and both cases (21–30), first sums and words (31–40). The set has no solutions and no
+introduction: the control pattern on each page is enough. `--extras` makes three separate pages with the rules,
+paper tiles and the fit test. `--only` takes page numbers or names such as `picnic`.
+
+Read the questions on pages 2, 13 and 34 aloud. Addition starts on page 31 (totals 2–5) and goes to
+seven on page 39. Page 33 asks for the hidden part of five, page 35 counts on along a path of ten.
+
+Use the number beside a picture to choose the tile. On pages with pink circles and blue squares the answer
+has the same shape and colour. Gold-rimmed numbers use all twelve answers. Leave the tiles in place for a
+break after six. Only check the full box.
+
+Texts and paintings live in `presets/atlas/book.json`, the exercises in `scripts/atlas_book.py`, the
+positions on each painting in `scripts/atlas_scenes.py`.
+
+## Nia and the moon’s lost lullaby
+
+Use this book for six child turns with a grown-up. Read `presets/moon/research.md` for
+readiness and the evidence for each page. Choose a story, not a second worksheet for the day.
+
+```bash
+python3 scripts/moon.py --check
+python3 scripts/moon.py --guide -o Start-en.pdf --previews guide/
+python3 scripts/moon.py -o Nia-en.pdf --previews games/
+python3 scripts/moon.py --stories -o Stories-en.pdf --previews stories/
+python3 scripts/moon.py --only 7,9 --again -o Encore.pdf --previews encore/
+```
+
+Use `--language de` for German. `--guide` makes the chooser and instructions only. For the
+story PDF, `--fit` prepends a fit test and `--key` appends the lid placements. `--again`
+changes placements and clues or alternatives. Ten b sheets use different illustrations.
+
+Nia has 16 pages. For a first game, try 01 or 02. Match two stitches on 12 before extending
+a chain on 12b. The 3 × 3 palace on 13 is spatial matching. Keep 11 (one more) before 15
+(two visible groups) and 16 (written addition). For early readers, pause at the numbered
+gaps on 10 and let the child choose a word. Read the wishes over the doors on 14.
+`--stories` makes a separate read-aloud PDF: pages 1–2 for 10, 3–4 for 14, 5–6 for 14b.
+Keep the second page of each pair hidden until after playing.
+
+The child picks a picture, then plays tiles 1–6. Each clue has two neighbouring choices
+with its badge. On each turn the adult covers the remaining picture with the tile numbered
+beside its crescent. Do this even after a wrong choice. Flip only after all six pairs.
+
+Optional music after 07: `python3 scripts/music_box.py -o 07-Waltz.wav` (NumPy needed
+only for audio). Add `--again` for 07b. The music follows the three-symbol calls in order.
+
+The bilingual read-aloud text is in `presets/moon/book.json`, not a twelve-task spec.
+The choices live in `scripts/moon_book.py`, the artwork in `assets/moon/` and `scripts/moon_art.py`.
+
+## Nia and the Flying Hat
+
+For more stories like The Feather Slide, make this separate book. It opens with The Feather
+Slide, then adds five chapters. Read `presets/flying-hat/research.md` for how to share the
+reading without turning the picture clues into a decoding test.
+
+```bash
+python3 scripts/flying_hat.py --check
+python3 scripts/flying_hat.py --language en -o Flying-Hat-en.pdf --previews hat-en/
+python3 scripts/flying_hat.py --language de -o Flying-Hat-de.pdf --previews hat-de/
+```
+
+Keep all 16 pages in order. Print A4 landscape at 100%, double-sided, short edge, eight
+loose sheets. Put the adult tiles on page 2 in order 12, 7, 9, 8, 11, 10 before each game.
+The child uses tiles 1 to 6 in story order. After each choice, take the next adult tile
+from the left and cover the other word. After the flip, turn the paper over to read on.
+The first book uses per-pair moon numbers instead.
+
+Use `--name` only for private copies. Generate anonymous copies in a separate directory
+for sharing. Do not publish personalised covers or their previews.
+
+## Original twelve-task sets
 
 ```bash
 python3 scripts/miniluek.py check presets/numbers/numbers.json     # validate a set
@@ -31,7 +117,7 @@ python3 scripts/miniluek.py kinds                                    # available
 fit test), `--fingers index|thumb` (finger habit). Tell the user to print at **100 % / actual size**, landscape, ideally in colour.
 Always look at the preview PNGs before handing over a PDF.
 
-## Writing a sheet set
+### Writing a twelve-task sheet set
 
 Three lanes ship as presets, each in English and German:
 
@@ -84,10 +170,10 @@ Per sheet: `title`, optional `goal` (small grey line for adults) and `prompt`, `
   sets, letters and pictures are plain and uniform in their own containers, decoration stays out
   of the way, and grid sheets stay plain.
 
-Each sheet gets a control pattern from a library of 48 symmetric patterns (`"pattern": k` picks
+Each twelve-task sheet gets a control pattern from a library of 48 symmetric patterns (`"pattern": k` picks
 one; index 33 is unused since M1 was dropped; `check` notes a pattern repeated within a set, and no lane repeats one). The tile-back model is in `references/format.md`.
 
-## Order and use
+### Order of the original lanes
 
 The numbers lane follows the early-math progression in `presets/numbers/teaching-order.md`
 (sources per design choice: `presets/numbers/research.md`): small sets, counting, dice and finger

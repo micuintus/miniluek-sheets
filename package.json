@@ -1,7 +1,7 @@
 {
   "name": "@micuintus/miniluek-sheets",
   "version": "2.3.3",
-  "description": "Printable worksheets with working control patterns for the miniLÜK box: a JSON-driven generator, an agent skill, and numbers, letters and logic lanes in English and German.",
+  "description": "Nia’s Picture Atlas: 40 picture pages for the miniLÜK box in English and German, two companion books, a generator and an agent skill.",
   "keywords": [
     "pi-package",
     "miniluek",
@@ -23,7 +23,11 @@
     "url": "git+https://github.com/micuintus/miniluek-sheets.git"
   },
   "files": [
-    "miniluek-sheets",
+    "miniluek-sheets/SKILL.md",
+    "miniluek-sheets/assets",
+    "miniluek-sheets/presets",
+    "miniluek-sheets/references",
+    "miniluek-sheets/scripts/*.py",
     "docs",
     "README.md",
     "NOTICE.md",
