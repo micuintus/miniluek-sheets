@@ -6,8 +6,7 @@ description: |
   miniLÜK exercises: counting, dice, fingers, comparing, numerals, number path, ten-frame,
   one more, addition to seven, take-away, letters, first sounds, short words, AB patterns, shapes,
   odd one out, places on a map, or any picture matching, themed with princesses, animals or
-  other pictures. Includes Nia’s Picture Atlas (46 pages), six-turn games for a child and a grown-up,
-  and the shared-reading book Nia and the Flying Hat.
+  other pictures. Includes Nia’s Picture Atlas, 46 finished picture pages in English and German.
 ---
 
 # miniLÜK sheets
@@ -15,8 +14,7 @@ description: |
 Each sheet is one A4 landscape page: numbered clues on top, the answer grid at the bottom
 under the clear lid (box hinge on the lower paper edge), the control pattern in between. The
 child puts tile *n* on the picture that answers task *n*, closes the box, turns it over so that
-the hinge is at the top, opens it and compares the tile backs with the printed pattern. Only the
-two-player books use six adult tiles.
+the hinge is at the top, opens it and compares the tile backs with the printed pattern.
 
 Requires Python 3.9+ and Pillow. Run from this skill directory. Print A4 landscape at 100%.
 Always inspect the preview PNGs before handing over a PDF.
@@ -52,61 +50,6 @@ break after six. Only check the full box.
 Texts and paintings live in `presets/atlas/book.json`, the exercises in `scripts/atlas_book.py`, the
 positions on each painting in `scripts/atlas_scenes.py`. In a story line the missing word stands in braces.
 In titles and tasks a page name in braces becomes its number.
-
-## Nia and the moon’s lost lullaby
-
-Use this book for six child turns with a grown-up. Read `presets/moon/research.md` for
-readiness and the evidence for each page. Choose a story, not a second worksheet for the day.
-
-```bash
-python3 scripts/moon.py --check
-python3 scripts/moon.py --guide -o Start-en.pdf --previews guide/
-python3 scripts/moon.py -o Nia-en.pdf --previews games/
-python3 scripts/moon.py --stories -o Stories-en.pdf --previews stories/
-python3 scripts/moon.py --only 7,9 --again -o Encore.pdf --previews encore/
-```
-
-Use `--language de` for German. `--guide` makes the chooser and instructions only. For the
-story PDF, `--fit` prepends a fit test and `--key` appends the lid placements. `--again`
-changes placements and clues or alternatives. Ten b sheets use different illustrations.
-
-Nia has 16 pages. For a first game, try 01 or 02. Match two stitches on 12 before extending
-a chain on 12b. The 3 × 3 palace on 13 is spatial matching. Keep 11 (one more) before 15
-(two visible groups) and 16 (written addition). For early readers, pause at the numbered
-gaps on 10 and let the child choose a word. Read the wishes over the doors on 14.
-`--stories` makes a separate read-aloud PDF: pages 1–2 for 10, 3–4 for 14, 5–6 for 14b.
-Keep the second page of each pair hidden until after playing.
-
-The child picks a picture, then plays tiles 1–6. Each clue has two neighbouring choices
-with its badge. On each turn the adult covers the remaining picture with the tile numbered
-beside its crescent. Do this even after a wrong choice. Flip only after all six pairs.
-
-Optional music after 07: `python3 scripts/music_box.py -o 07-Waltz.wav` (NumPy needed
-only for audio). Add `--again` for 07b. The music follows the three-symbol calls in order.
-
-The bilingual read-aloud text is in `presets/moon/book.json`, not a twelve-task spec.
-The choices live in `scripts/moon_book.py`, the artwork in `assets/moon/` and `scripts/moon_art.py`.
-
-## Nia and the Flying Hat
-
-For more stories like The Feather Slide, make this separate book. It opens with The Feather
-Slide, then adds five chapters. Read `presets/flying-hat/research.md` for how to share the
-reading without turning the picture clues into a decoding test.
-
-```bash
-python3 scripts/flying_hat.py --check
-python3 scripts/flying_hat.py --language en -o Flying-Hat-en.pdf --previews hat-en/
-python3 scripts/flying_hat.py --language de -o Flying-Hat-de.pdf --previews hat-de/
-```
-
-Keep all 16 pages in order. Print A4 landscape at 100%, double-sided, short edge, eight
-loose sheets. Put the adult tiles on page 2 in order 12, 7, 9, 8, 11, 10 before each game.
-The child uses tiles 1 to 6 in story order. After each choice, take the next adult tile
-from the left and cover the other word. After the flip, turn the paper over to read on.
-The first book uses per-pair moon numbers instead.
-
-Use `--name` only for private copies. Generate anonymous copies in a separate directory
-for sharing. Do not publish personalised covers or their previews.
 
 ## Original twelve-task sets
 

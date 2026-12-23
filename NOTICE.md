@@ -148,20 +148,6 @@ painted `farm`, `hoard1`, `hoard2`, `houses2`, `ice`, `kitchen`, `lake1`, `lake2
 painted the hands, the hopping animals and their stones, the puppies and monsters, eleven of the
 twelve helpful things, the pearl, the blueberry and the coin.
 
-The Atlas also uses paintings from `assets/moon/`. `portraits.jpg` and the two butterfly wings are
-cut from the paintings. `atlas_art.py` and `atlas_scenes.py` draw the teaching material on them. The
-type uses the licence above. The Atlas contains no emoji.
-
-## Nia and the moon’s lost lullaby
-
-The scene paintings and the twelve dream icons in `miniluek-sheets/assets/moon/` were
-generated with Gemini 3.1 Flash Image. `moon_art.py` and `moon.py` place the words,
-counted sets, badges and answers on the page.
-The original waltz in `music_box.py` synthesises its own sounds. The theatre and orchestra
-scenes draw on *The Nutcracker* and *Peter and the Wolf*; the waltz uses neither score.
-
-## Nia and the Flying Hat
-
-The book reuses the tea party and cherry illustrations from the first book. The additional
-paintings in `miniluek-sheets/assets/flying-hat/` were generated with Gemini 3.1 Flash Image.
-`flying_hat.py` sets the words and positions the six clues in each scene.
+`portraits.jpg` and the two butterfly wings are cut from the paintings. `atlas_art.py` and
+`atlas_scenes.py` draw the teaching material on them. The type uses the licence above. The Atlas contains
+no emoji.

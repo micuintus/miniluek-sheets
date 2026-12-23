@@ -18,7 +18,6 @@ only makes preschool-mode sheets.
 | Rows | centres 3.05 cm and 7.15 cm above the lower paper edge (= hinge) |
 | Plain tasks | 3.4 cm cells at the same column positions, rows at 18.7 cm and 15.15 cm |
 | Picture Atlas | Twelve clues across 28.3 cm, twelve answer frames without tile numbers |
-| Moon’s lost lullaby | Six clues in a 25 × 9.4 cm picture, six horizontal answer pairs in the same lid grid |
 | Box | sold as "26 × 13 cm" closed by dealers; tiles 4 × 4 cm |
 
 The pitch was measured from published booklet pages and confirmed on a physical box.
@@ -52,16 +51,3 @@ pictures without filling the other compartments.
 
 Paper tiles need no box: `atlas_extras.paper_back` gives what a tile shows once it is flipped over its upper
 edge and stays in its place. `check_paper` compares that with the printed pattern on every page.
-
-## Six turns on the same box
-
-Nia's `moon_book.layout` builds the lower row by reflecting the upper tile backs vertically.
-For sheet 01 the upper row is `1 12 | 7 2 | 3 9` and the lower row is `10 6 | 4 8 | 5 11`.
-Tile 3 mirrors to 5. The lower pairs carry the child badges 6, 4, 5.
-
-Both compartments in a pair show the same badge and the same crescent number. Place the child
-tile on the chosen picture and the crescent tile on the other. In four pairs a wrong choice
-swaps green and blue. Both tiles in each of the other two pairs are red. Check the cream
-corners as well as the colours.
-`moon.py --check` tries all 64 choices of sides per page and printing. Only one arrangement
-reproduces the entire pattern.
