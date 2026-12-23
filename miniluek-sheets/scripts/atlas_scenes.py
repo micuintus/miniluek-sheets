@@ -26,11 +26,44 @@ from atlas_art import (
     soft_shadow,
     stamp,
     sticker,
+    units,
 )
 from atlas_book import PAGES
 
 # The painted surface that carries a clue: centre and half axes. Then the place of the tile number.
 SPOTS = {
+    "pyjamas": [
+        (104, 178, 34, 30, 57, 152),
+        (186, 108, 34, 30, 138, 84),
+        (220, 230, 34, 30, 172, 208),
+        (290, 84, 34, 30, 241, 62),
+        (314, 196, 34, 30, 265, 172),
+        (390, 156, 34, 30, 341, 132),
+    ],
+    "dragon": [
+        (112, 164, 34, 30, 64, 140),
+        (204, 98, 34, 30, 155, 76),
+        (226, 206, 34, 30, 178, 186),
+        (314, 90, 34, 30, 265, 68),
+        (346, 196, 34, 30, 297, 172),
+        (438, 170, 34, 30, 389, 146),
+    ],
+    "storm": [
+        (105, 100, 40, 40, 30, 74),
+        (431, 229, 30, 30, 371, 212),
+        (470, 84, 60, 50, 377, 50),
+        (503, 262, 50, 30, 443, 277),
+        (650, 60, 24, 24, 603, 42),
+        (730, 203, 40, 40, 672, 176),
+    ],
+    "pond": [
+        (206, 96, 60, 34, 124, 97),
+        (114, 178, 50, 28, 46, 182),
+        (184, 277, 70, 36, 97, 275),
+        (606, 90, 50, 30, 674, 92),
+        (700, 166, 50, 30, 764, 168),
+        (640, 270, 70, 40, 730, 270),
+    ],
     "buns": [
         (111, 370, 50, 50, 48, 314),
         (185, 177, 44, 48, 118, 127),
@@ -241,7 +274,7 @@ SPOTS = {
     ],
     "treedoors": [
         (84.8, 132, 55.8, 21.5, 84.8, 79),
-        (211.2, 37.5, 62.2, 23, 122, 38),
+        (211.2, 37.5, 62.2, 23, 301, 38),
         (323.5, 184, 58.5, 22.5, 283.5, 131),
         (489.5, 184, 59.5, 22.5, 531.5, 131),
         (597.2, 37.5, 59.8, 23, 510, 38),
@@ -299,6 +332,8 @@ SPOTS = {
 
 # Where the numbers go when the painted thing itself is the clue.
 SUBJECTS = {
+    "peter": [(105, 205), (214, 206), (300, 108), (413, 48), (561, 138), (411, 238)],
+    "whale": [(250, 245), (287, 31), (402, 33), (560, 129), (640, 123), (784, 84)],
     "ink": [(605, 322), (215, 210), (150, 380), (525, 398), (150, 108), (482, 268)],
     "race": [(90, 329), (105, 440), (330, 440), (582, 108), (300, 200), (600, 362)],
     "brass": [(67, 282), (392, 398), (455, 258), (500, 122), (405, 80), (783, 326)],
@@ -342,16 +377,35 @@ def lay(p, x, y, name, size, shade=70):
     picture(p, x, y, name, size)
 
 
-def sign(p, x, y, value, size, width, angle=0, colour=INK):
+def sign(p, x, y, value, size, width, angle=0, colour=INK, joined=()):
     lower = str(value) != str(value).upper()
     if lower and set("gjpqy") & set(value):
         # Descenders need room below the line.
         y -= 0.08 * size
     if not angle:
-        p.label(x, y, value, size, colour, width, level=lower)
+        p.label(x, y, value, size, colour, width, level=lower, joined=joined)
         return
     layer = Image.new("RGBA", p.pt(width + 16, 1.8 * size + 8))
     Paper(layer, p.scale).label(width / 2 + 8, 0.9 * size + 4, value, size, colour, width, level=lower)
+    layer = layer.rotate(angle, Image.BICUBIC, expand=True)
+    a, b = p.pt(x, y)
+    p.img.paste(layer, (a - layer.width // 2, b - layer.height // 2), layer)
+
+
+def letter_patch(p, x, y, letter, angle):
+    """A cloth patch with both forms of a letter, sewn on with Nia's red thread."""
+    side, k = 78, p.scale
+    layer = Image.new("RGBA", (round(side * k), round(side * k)))
+    q = Paper(layer, k)
+    box(q, side / 2 + 1.5, side / 2 + 2.5, 68, 60, 9, "#1c5a4a")
+    box(q, side / 2, side / 2, 68, 60, 9, "#fff3d6", "#c9a56a", 1.5)
+    for u, v, w, h in ((0, -25, 58, 0), (0, 25, 58, 0), (-29, 0, 0, 50), (29, 0, 0, 50)):
+        steps = round((w + h) / 9)
+        for i in range(steps):
+            a, b = (i + 0.2) / steps - 0.5, (i + 0.72) / steps - 0.5
+            ends = [(side / 2 + u + w * t, side / 2 + v + h * t) for t in (a, b)]
+            q.line(ends, "#e9444a", 2)
+    q.label(side / 2, side / 2 - 1, letter + letter.lower(), 40, INK, 50, level=True)
     layer = layer.rotate(angle, Image.BICUBIC, expand=True)
     a, b = p.pt(x, y)
     p.img.paste(layer, (a - layer.width // 2, b - layer.height // 2), layer)
@@ -367,6 +421,8 @@ def tag(p, x, y, w):
 
 # Text size, width and slope for each painted surface.
 LETTERS = {
+    "storm": ((66, 46, 74, 56, 42, 64), 90, (-9, 0, 0, 0, -16, 0)),
+    "pond": (62, 90, 0),
     "sails": ((38, 42, 56, 46, 46, 49), 60, 0),
     "tipping": (38, 130, 0),
     "stacked": (36, 138, 0),
@@ -383,7 +439,7 @@ LETTERS = {
 }
 
 
-def lettering(p, scene, j, x, y, text):
+def lettering(p, scene, j, x, y, text, lang):
     def pick(v):
         return v[j] if isinstance(v, tuple) else v
 
@@ -400,7 +456,7 @@ def lettering(p, scene, j, x, y, text):
         p.label(x, y, text, 75, INK, 72, stroke=4.5)
         return
     size, width, angle = LETTERS[scene]
-    sign(p, x, y, text, pick(size), pick(width), pick(angle))
+    sign(p, x, y, text, pick(size), pick(width), pick(angle), joined=units(text, lang))
 
 
 # The plates of the juggling squirrel tilt: things lie along the long axis.
@@ -639,7 +695,7 @@ def lily_path(p, i, n, direction):
         soft_shadow(p, u + 1, v + 7, 26, 10, (4, 40, 66), 110, 2.4)
         stamp(p, u, v, sticker(f"pad{(j * 2 + i) % 5 + 1}"), 53)
     u, v = pads[n - 1]
-    stamp(p, u, v + 4, sticker("frog"), 50, 50, foot=True)
+    stamp(p, u, v + 5, sticker("frogking"), 58, 58, foot=True)
     stamp(p, start + 14 * direction, y + 32, flag, 62, 84, foot=True)
     return start, y + 40
 
@@ -700,14 +756,17 @@ def washing(p, scene, j, things):
     return x - half - 6, y + 36
 
 
-HOUSES = {
-    "houses1": ((170.8, 183.6), (407.4, 182.2), (668.9, 181.5), (180.3, 432.9), (408.2, 432.8), (669.5, 433)),
-    "houses2": ((155.2, 181.6), (404.8, 181.6), (656.2, 181.6), (155.2, 398.5), (406, 398.5), (658, 398.5)),
-}
+HOUSES = ((155.2, 181.6), (404.8, 181.6), (656.2, 181.6), (155.2, 398.5), (406, 398.5), (658, 398.5))
 
 
-def house(p, scene, j, window):
-    x, y = HOUSES[scene][j]
+def palace(window):
+    """Nine painted princesses. The number stands on the left shoulder of the arch."""
+    row, col = divmod(window, 3)
+    return (131, 327.5, 524)[col], (88, 254, 401)[row]
+
+
+def house(p, j, window):
+    x, y = HOUSES[j]
     for k in range(9):
         r, c = divmod(k, 3)
         u, v = x + (c - 1) * 28, y + (r - 1) * 31
@@ -938,7 +997,7 @@ def surface(p, plain, sid, i, scene, clue, lang):
     if kind == "line":
         return washing(p, scene, j, v)
     if kind == "tower":
-        return house(p, scene, j, v)
+        return palace(v) if scene == "palace" else house(p, j, v)
     if kind == "extend":
         return charms(p, scene, j, v)
     if kind == "repair":
@@ -948,7 +1007,9 @@ def surface(p, plain, sid, i, scene, clue, lang):
         colour = "#aa2356" if scene == "sunskirt" else "#5a458f"
         shape(p, x, y, v, (39, 41, 38, 44, 41, 43)[j], colour, 0, scene == "seasilk", True)
     elif kind == "text":
-        lettering(p, scene, j, x, y, v)
+        lettering(p, scene, j, x, y, v, lang)
+    elif kind == "card":
+        letter_patch(p, x, y, v, (-7, 5, -4, 6, -5, 4)[j])
     elif kind == "topping":
         topping(p, x, y, scene, j, *v)
     elif kind == "take":
@@ -982,9 +1043,9 @@ def painting(scene):
 
 
 def half_page(sid, lang, scene, qs, half, badges=True):
-    h = 344 if "story" in PAGES[sid] or "questions" in PAGES[sid] else 544
+    h = 344 if PAGES[sid].keys() & {"story", "questions", "gaps"} else 544
     size = round(810 * SCALE), round(h * SCALE)
-    if "questions" in PAGES[sid]:
+    if PAGES[sid].keys() & {"questions", "gaps"}:
         return painting(scene).resize(size, Image.LANCZOS)
     # Draw at twice the size: scaled down, every edge is smooth.
     panel = painting(scene).resize((2 * size[0], 2 * size[1]), Image.LANCZOS)

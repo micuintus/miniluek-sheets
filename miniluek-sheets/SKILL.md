@@ -6,8 +6,8 @@ description: |
   miniLÜK exercises: counting, dice, fingers, comparing, numerals, number path, ten-frame,
   one more, addition to seven, take-away, letters, first sounds, short words, AB patterns, shapes,
   odd one out, places on a map, or any picture matching, themed with princesses, animals or
-  other pictures. Includes Nia’s Picture Atlas, six-turn games for a child and a grown-up, and the
-  shared-reading book Nia and the Flying Hat.
+  other pictures. Includes Nia’s Picture Atlas (46 pages), six-turn games for a child and a grown-up,
+  and the shared-reading book Nia and the Flying Hat.
 ---
 
 # miniLÜK sheets
@@ -30,24 +30,28 @@ supports custom JSON.
 ```bash
 python3 scripts/atlas.py --check
 python3 scripts/atlas.py -o Atlas-en.pdf --previews atlas/
-python3 scripts/atlas.py --language de --only 1,15,35 -o First-de.pdf
+python3 scripts/atlas.py --language de --only 1,10,41 -o First-de.pdf
 python3 scripts/atlas.py --extras -o Atlas-HowTo-en.pdf
 ```
 
-Forty pages in four steps of ten: look and count to six (1–10), first numerals and letters (11–20), up
-to ten and both cases (21–30), first sums and words (31–40). The set has no solutions and no
-introduction: the control pattern on each page is enough. `--extras` makes three separate pages with the rules,
-paper tiles and the fit test. `--only` takes page numbers or names such as `picnic`.
+46 pages in four steps: look and count to six (1–11), first sounds, letters and numerals (12–23), up
+to ten and the whole alphabet (24–35), first words and sums (36–46). The set has no solutions and no
+introduction: the control pattern on each page is enough. `--extras` makes seven separate pages: cover, rules, a star
+map for choosing a page, two pages on the skills, paper tiles and the fit test. `--name` puts a child’s name on the cover
+and the star map. Keep such copies private. `--only` takes page numbers or names such as `picnic`.
 
-Read the questions on pages 2, 13 and 34 aloud. Addition starts on page 31 (totals 2–5) and goes to
-seven on page 39. Page 33 asks for the hidden part of five, page 35 counts on along a path of ten.
+Read the questions on pages 2, 16 and 38 aloud. Pages 10, 36 and 46 tell one story with a missing word
+at each number: read it through once, then pause at the gaps. Addition starts on page 37 (totals 2–5) and
+goes to seven on page 45. Page 39 asks for the hidden part of five, page 41 counts on along a path of ten.
+`atlas.py --check` also refuses a word whose letters, or a numeral, no earlier page has shown.
 
 Use the number beside a picture to choose the tile. On pages with pink circles and blue squares the answer
 has the same shape and colour. Gold-rimmed numbers use all twelve answers. Leave the tiles in place for a
 break after six. Only check the full box.
 
 Texts and paintings live in `presets/atlas/book.json`, the exercises in `scripts/atlas_book.py`, the
-positions on each painting in `scripts/atlas_scenes.py`.
+positions on each painting in `scripts/atlas_scenes.py`. In a story line the missing word stands in braces.
+In titles and tasks a page name in braces becomes its number.
 
 ## Nia and the moon’s lost lullaby
 

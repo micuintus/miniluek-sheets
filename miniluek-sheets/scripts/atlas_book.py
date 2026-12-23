@@ -1,6 +1,7 @@
-"""Nia’s Picture Atlas: forty pages in four steps, twelve numbered clues on each."""
+"""Nia’s Picture Atlas: 46 pages in four steps, twelve numbered clues on each."""
 
 import json
+import re
 from collections import Counter
 from pathlib import Path
 from typing import NamedTuple
@@ -9,6 +10,8 @@ from luek_model import block_pattern, check_pattern, pattern_library, pattern_of
 
 PRESETS = Path(__file__).resolve().parents[1] / "presets"
 PAGES = json.loads((PRESETS / "atlas/book.json").read_text(encoding="utf-8"))
+# The page that opens each step.
+STEPS = "treats starts tenframe voyage".split()
 PATTERNS = pattern_library() + [
     block_pattern(list(zip(order, ("GT", "K", "K")))) for order in ("RGB", "BRG", "GBR", "RBG", "BGR")
 ]
@@ -34,7 +37,7 @@ HOPS = (
     "penguin11 seal33 icebear73 snowfox23 puffin43 snowhare62"
 ).split()
 # Spots on the left half of a wing: outer or inner column, upper, middle or lower row.
-MIRROR = "OU+IL OM+IU OU IU+OL OU+IM IU OU+IM+OL OM+IL IU+IL IU+OM+IL OU+OL IM+OL".split()
+MIRROR = "OU IU OU+IL IU+OL OM+IU OU+IM OM+IL IM+OL IU+IL OU+OL OU+IM+OL IU+OM+IL".split()
 # Stickers whose file name differs from the lowercase word.
 PICTURES = {
     "Affe": "monkey",
@@ -45,17 +48,31 @@ PICTURES = {
     "Baum": "tree",
     "Biene": "bee",
     "Birne": "pear",
+    "Drachen": "kite",
+    "Esel": "donkey",
+    "Eule": "owl",
+    "Hose": "trousers",
+    "Igel": "hedgehog",
+    "Junge": "boy",
+    "Nadel": "needle",
+    "Seife": "soap",
+    "Uhr": "wallclock",
+    "Vogel": "bird",
+    "clock": "wallclock",
+    "hand": "hand-5",
+    "Blume": "flower",
     "Boot": "boat",
     "Ente": "duck",
     "Erdbeere": "strawberry",
     "Fahne": "flag",
+    "Feder": "feather",
     "Fisch": "fish",
     "Fliege": "fly",
     "Fuchs": "fox",
     "Geschenk": "gift",
     "Glocke": "bell",
     "Hahn": "rooster",
-    "Hand": "hand-de-5",
+    "Hand": "hand-5",
     "Hase": "bunny",
     "Haus": "house",
     "Herz": "heart",
@@ -64,6 +81,7 @@ PICTURES = {
     "Hund": "dog",
     "Hut": "hat",
     "Katze": "cat",
+    "Kirsche": "cherry",
     "Kuh": "cow",
     "Löwe": "lion",
     "Lutscher": "lollipop",
@@ -74,11 +92,14 @@ PICTURES = {
     "Mund": "mouth",
     "Muschel": "shell",
     "Nase": "nose",
+    "Orange": "orange",
     "Pilz": "mushroom",
+    "Schal": "scarf",
     "Seehund": "seal",
     "Sonne": "sun",
     "Tanne": "fir",
     "Tasse": "cup",
+    "Tisch": "table",
     "Torte": "cake",
     "Wal": "whale",
     "Wolke": "cloud",
@@ -107,7 +128,7 @@ CREW = {"M": "mouse", "F": "frog", "C": "chick"}
 # One search field: every clue and every answer occurs once, and twelve choices are no extra hurdle.
 WHOLE = set(
     "treats guests balloons toyshop carts umbrellas washing cocoa partners lights fairies boats "
-    "nightpost farmyard dominoes".split()
+    "nightpost farmyard dominoes swap".split()
 )
 
 # One digit per tile. A stands for ten.
@@ -133,11 +154,11 @@ CROWDS = (
 )
 
 DUELS = {
-    "balloons": "41 31 26 25 63 24 64 35 53 46 36 42",
-    "carts": "14 52 24 62 31 15 42 35 46 53 63 24",
+    "balloons": "41 31 26 25 63 24 64 35 53 46 45 32",
+    "carts": "14 52 24 62 31 15 32 34 56 43 65 45",
     "umbrellas": "25 41 63 35 24 62 12 43 65 23 54 34",
 }
-SUMS = "22 21 34 11 24 32 33 23 11 43 31 12"
+SUMS = "21 11 32 22 34 24 12 31 11 23 43 33"
 FAIRIES = "H12 S22 S32 H23 G11 G13 G32 S11 H13 S12 G21 H11".split()
 
 
@@ -157,6 +178,23 @@ def turn(kind, value, target, answer):
 
 def family(sid, index):
     return None if sid in WHOLE else index // 6
+
+
+def numbered(text):
+    """Page names in braces become page numbers."""
+    return text.format(**{name: n for n, name in enumerate(PAGES, 1)})
+
+
+def step_pages():
+    """The page names of each step."""
+    ids = list(PAGES)
+    starts = [ids.index(first) for first in STEPS] + [len(ids)]
+    return [ids[a:b] for a, b in zip(starts, starts[1:])]
+
+
+def headline(sid, lang):
+    """Title, story line and task."""
+    return [numbered(line) for line in PAGES[sid][lang]]
 
 
 def layout(sid):
@@ -194,11 +232,25 @@ def listening(sid, lang):
         yield turn("question", de if lang == "de" else en, "picture", face)
 
 
+def cloze(line):
+    """Split a story line at its gap: the text before, the missing word, the text after."""
+    return re.fullmatch(r"([^{}]*)\{([^{}]+)\}([^{}]*)", line).groups()
+
+
+def story(sid, lang):
+    """An adult reads aloud and stops at each number. The child says the missing word."""
+    for line in PAGES[sid]["gaps"][lang]:
+        yield turn("gap", line, "noun" if sid == "feather" else "text", cloze(line)[1])
+
+
 def reading(sid, lang):
     entry = PAGES[sid]
-    if sid == "rhymes":
-        for clue, answer in entry["rhymes_" + lang]:
+    if sid in ("rhymes", "starts"):
+        for clue, answer in entry["pairs_" + lang]:
             yield turn("noun", clue, "noun", answer)
+    elif sid == "storm":
+        for c in entry["letters_" + lang]:
+            yield turn("text", c, "text", c.lower())
     elif sid in ("toyshop", "partners"):
         for i, k in enumerate(entry["order"]):
             c = alphabet(lang)[k]
@@ -211,11 +263,14 @@ def reading(sid, lang):
             if sid == "kites":
                 yield turn("text", word[0].upper(), "noun", word)
             else:
-                yield turn("noun", word, "text", word[0].upper())
+                yield turn("noun", word, "text", word[0].upper() if sid == "picnic" else word[0].lower())
+    elif sid == "pyjamas":
+        for letter, word in entry["pairs_" + lang]:
+            yield turn("card", letter, "noun", word)
     elif sid == "igloo":
         for half in entry["vowels_" + lang]:
             for word in half:
-                yield turn("noun", word, "text", word[0].upper())
+                yield turn("noun", word, "card", word[0].upper())
     elif sid == "cablecar":
         for word, start in entry["starts_" + lang]:
             yield turn("text", start, "noun", word)
@@ -269,6 +324,8 @@ def restore(rail):
 def exercises(sid, lang):
     if "questions" in PAGES[sid]:
         yield from listening(sid, lang)
+    elif "gaps" in PAGES[sid]:
+        yield from story(sid, lang)
     elif sid in COUNTS:
         for i, c in enumerate(COUNTS[sid].replace(" ", "")):
             yield count(sid, i, int(c, 16))
@@ -338,6 +395,15 @@ RIMES = {
 }
 
 
+# Words with the same first sound. Its letter may differ, as in Vogel and Fuchs.
+ONSETS = {
+    "en": "wolf worm whale wateringcan|cat cake car|tree train|bird bee boat ball|grandpa goat|Nia nose|fish fox|"
+    "dog duck|mouse moon",
+    "de": "Wolf Wurm Wal Wolke|Katze Kuh Kiwi|Baum Biene Boot Bus|Vogel Fuchs Fisch Feder|Opa Orange|Nia Nase|Hund Haus|"
+    "Maus Mond",
+}
+
+
 def check_reading(sid, lang, qs):
     entry = PAGES[sid]
     if sid == "rhymes":
@@ -345,7 +411,12 @@ def check_reading(sid, lang, qs):
         for q in qs:
             mates = [p for p in qs if rime[p.answer.value] == rime[q.clue.value]]
             assert mates == [q], (lang, q)
-    if sid in ("kites", "cablecar", "nightpost"):
+    if sid == "starts":
+        sound = {w: i for i, group in enumerate(ONSETS[lang].split("|")) for w in group.split()}
+        for half in (qs[:6], qs[6:]):
+            for q in half:
+                assert [p for p in half if sound[p.answer.value] == sound[q.clue.value]] == [q], (lang, q)
+    if sid in ("kites", "pyjamas", "cablecar", "nightpost"):
         for i, q in enumerate(qs):
             matches = [
                 p
@@ -361,11 +432,29 @@ def check_reading(sid, lang, qs):
         assert min(initials.values()) >= 3, initials
     if sid in ("nightpost", "dominoes"):
         names = entry["words_" + lang]
-        pairs = Counter(w[:2] for w in names)
-        assert min(pairs.values()) >= 2, pairs
-        for start in pairs:
+        # The first letter never settles it. In the last set the length does not either.
+        starts = Counter(w[0] for w in names)
+        assert min(starts.values()) >= 2, starts
+        for start in starts if sid == "dominoes" else ():
             lengths = [len(w) for w in names if w.startswith(start)]
-            assert max(lengths) - min(lengths) <= (0 if sid == "dominoes" else 1), start
+            assert max(lengths) - min(lengths) <= 1, start
+
+
+def check_story(sid, lang, qs):
+    if "gaps" not in PAGES[sid]:
+        return
+    heard = " ".join(headline(sid, lang))
+    for q in qs:
+        before, word, after = cloze(q.clue.value)
+        heard += " " + before
+        # Nobody may hear or read the missing word before its gap.
+        assert not re.search(rf"\b{word}\b", heard + after, re.I), (sid, lang, word)
+        heard += word + after
+    initials = [q.answer.value[0].lower() for q in qs]
+    if sid == "voyage":
+        assert len(set(initials[:6])) == len(set(initials[6:])) == 6, initials
+    if sid == "swap":
+        assert min(Counter(initials).values()) > 1, initials
 
 
 def check_number(sid, qs):
@@ -416,7 +505,7 @@ def check_number(sid, qs):
         elif i < 6:
             assert ratio >= 2
         else:
-            assert 1.5 <= ratio <= 2
+            assert ratio < 1.7
 
 
 def check_logic(sid, qs):
@@ -451,12 +540,38 @@ def check_logic(sid, qs):
             assert len(set(shapes)) == 6 and sum(s in shapes for s in swapped) == 6, half
 
 
+def check_path():
+    """Sounds before letters, and no letter or numeral that no earlier page has shown."""
+    ids = list(PAGES)
+    assert ids.index("rhymes") < ids.index("starts") < ids.index("toyshop")
+    for lang in ("en", "de"):
+        letters, numerals, sounds = set(), set(), set()
+        for sid in PAGES:
+            sides = [mark for q in turns(sid, lang) for mark in q]
+            marks = [mark.value for mark in sides if mark.kind == "text"]
+            printed = set("".join(v for v in marks if len(v) > 1 and not v.isdigit()))
+            assert printed <= letters, (sid, lang, printed - letters)
+            if sid == "voyage":
+                # Here the first sound has to lead to the word.
+                assert {v[0].upper() for v in marks} <= sounds, {v[0].upper() for v in marks} - sounds
+            if sid in ("picnic", "kites", "igloo", "pyjamas", "pear"):
+                sounds |= {m.value.upper() for m in sides if m.kind == "card" or m.kind == "text"}
+            letters |= {v for v in marks if len(v) == 1 and not v.isdigit()}
+            letters |= {v for mark in sides if mark.kind == "card" for v in (mark.value, mark.value.lower())}
+            counts = {int(v) for v in marks if v.isdigit()}
+            assert sid in ("pearls", "tenframe") or counts <= numerals, (sid, counts - numerals)
+            numerals |= counts
+        alphabet = "abcdefghijklmnopqrstuvwxyz"
+        assert letters >= set(alphabet + alphabet.upper()) and numerals == set(range(1, 11))
+
+
 def check():
     looks = [pattern_of(layout(s)) for s in PAGES]
-    assert len(PAGES) == len({str(look) for look in looks}) == 40
+    assert len(PAGES) == len({str(look) for look in looks}) == 46
     # Neighbouring pages differ in their colours, not only in the pale corners.
     colours = [[tile[0] for row in look for tile in row] for look in looks]
     assert all(one != two for one, two in zip(colours, colours[1:]))
+    check_path()
     contests = [frozenset(q.clue.value[::2]) for sid in DUELS for q in turns(sid, "en")]
     assert len(set(contests)) == 36 and all(len(pair) == 2 for pair in contests)
     for lang in ("en", "de"):
@@ -474,6 +589,7 @@ def check():
             for side in (0, 1):
                 assert len({(family(sid, i), q[side]) for i, q in enumerate(qs)}) == 12, (sid, side, lang)
             check_reading(sid, lang, qs)
+            check_story(sid, lang, qs)
             check_number(sid, qs)
             check_logic(sid, qs)
     assert max(tasks.values()) == 1

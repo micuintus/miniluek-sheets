@@ -1,8 +1,10 @@
 """Painted stickers, marks and answer fields of the Picture Atlas. One painting is 810 units wide."""
 
+import re
+from functools import partial
 from math import cos, pi, sin
 
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, features
 
 import miniluek as m
 from atlas_book import family, noun_picture
@@ -17,6 +19,9 @@ PAPER = "#fff9e9"
 WIDTH = 14.05
 HEIGHT = WIDTH * 544 / 810
 SCALE = m.CM * WIDTH / 810
+
+# Beginners need to see f and i apart, and an l that cannot be taken for an I. Pillow can only do that with Raqm.
+READABLE = ["-liga", "cv39"] if features.check("raqm") else None
 
 
 class Paper:
@@ -39,14 +44,15 @@ class Paper:
         if edge:
             self.line(pts + pts[:1], edge, w)
 
-    def label(self, x, y, word, size, colour, limit=None, stroke=0, level=False):
+    def label(self, x, y, word, size, colour, limit=None, stroke=0, level=False, joined=()):
         d = self.d
         word = str(word)
+        long = partial(d.textlength, features=READABLE)
         f = m.font(round(size * self.scale / m.CM, 3))
-        if limit and d.textlength(word, f) > limit * self.scale:
-            size *= limit * self.scale / d.textlength(word, f)
+        if limit and long(word, f) > limit * self.scale:
+            size *= limit * self.scale / long(word, f)
             f = m.font(round(size * self.scale / m.CM, 3))
-        l, top, r, b = d.textbbox((0, 0), word, font=f)
+        l, top, r, b = d.textbbox((0, 0), word, font=f, features=READABLE)
         if level:
             # Centre a capital, so that all words of one page stand on the same line.
             _, top, _, b = d.textbbox((0, 0), "H", font=f)
@@ -58,7 +64,13 @@ class Paper:
             fill=colour,
             stroke_width=round(stroke * self.scale),
             stroke_fill=CREAM,
+            features=READABLE,
         )
+        for i, j in joined:
+            start = xx - (l + r) / 2 + long(word[:i], f) + 0.05 * f.size
+            end = xx - (l + r) / 2 + long(word[:j], f) - 0.05 * f.size
+            line = yy - (top + b) / 2 + f.getmetrics()[0] + 0.13 * f.size
+            d.line((start, line, end, line), TEAL, max(1, round(0.055 * f.size)))
 
 
 class Detail(Paper):
@@ -255,11 +267,11 @@ def die(p, x, y, n, side, frame=True, turn=0):
 
 
 def fingers(p, x, y, n, size, lang):
-    """English hands count from the index finger, German ones from the thumb."""
-    five, one = sticker(f"hand-{lang}-5"), sticker(f"hand-{lang}-1")
+    """One to three start with the index finger (English) or the thumb (German). Four to six look alike."""
     if n < 6:
-        stamp(p, x, y, sticker(f"hand-{lang}-{n}"), size)
+        stamp(p, x, y, sticker(f"hand-{lang}-{n}" if n < 4 else f"hand-{n}"), size)
         return
+    five, one = sticker("hand-5"), sticker("hand-de-1")
     k = size * 0.58 / five.width
     stamp(p, x - size * 0.24, y, five.transpose(Image.FLIP_LEFT_RIGHT), five.width * k, size)
     stamp(p, x + size * 0.3, y, one, one.width * k, size)
@@ -294,12 +306,12 @@ SPOT = "#2a1c3a"
 # middle or lower row, and the frame of one right wing. The lit left wing uses the same spots mirrored.
 WINGS = {
     "butterfly": dict(
-        spots=dict(OU=(67, -22), IU=(32, 4), OM=(62, 10), IM=(21, 22), OL=(48, 60), IL=(19, 50)),
+        spots=dict(OU=(67, -22), IU=(32, 4), OM=(58, 10), IM=(21, 22), OL=(48, 60), IL=(19, 50)),
         frame=(5.6, -44.5, 88.8, 95.5),
         dot=8.6,
     ),
     "moth": dict(
-        spots=dict(OU=(61, -18), IU=(30, 3), OM=(56, 11), IM=(19, 20), OL=(42, 58), IL=(18, 47)),
+        spots=dict(OU=(61, -18), IU=(30, 3), OM=(52, 11), IM=(19, 20), OL=(42, 58), IL=(18, 47)),
         frame=(5, -37.5, 82.7, 84.2),
         dot=8,
     ),
@@ -353,12 +365,34 @@ SHAPE_LOOK = (
 )
 
 
-def draw_answer(p, x, y, answer, lang, tile=1):
+# Letters that make one sound together get a line below, as the Berlin guidance asks for first words.
+UNITS = {
+    "en": re.compile(r"sh|ch|ck|th|wh|ee|ea|oa|ai|ou|oo|ow|[aeiou]r(?![aeiou])|([a-z])\1", re.I),
+    "de": re.compile(r"sch|chs|ch|ck|au|eu|ei|ai|ie|[aeiou]h(?![aeiou])|([a-z])\1", re.I),
+}
+
+
+def units(word, lang):
+    return [m.span() for m in UNITS[lang].finditer(word)] if len(word) > 2 else []
+
+
+def word_size(qs, lang):
+    """All printed words of one page share the size that fits the longest of them."""
+    words = [q.answer.value for q in qs if q.answer.kind == "text"]
+    if not any(len(w) > 2 for w in words):
+        return 124
+    f = m.font(1)
+    return min(56 if lang == "de" else 67, *(174 * f.size / f.getlength(w) for w in words))
+
+
+def draw_answer(p, x, y, answer, lang, tile=1, size=124):
     kind, v = answer
     if kind == "text":
         lower = v != v.upper()
-        size = 124 if len(v) == 1 or v.isdigit() else 56 if lang == "de" else 67
-        p.label(x, y - (8 if lower else 0), v, size, INK, 174, level=lower)
+        p.label(x, y - (8 if lower else 0), v, size, INK, 174, level=lower, joined=units(v, lang))
+    elif kind == "card":
+        # Both forms of a letter side by side, as on a letter card.
+        p.label(x, y, v + v.lower(), 104, INK, 174, level=True)
     elif kind == "picture":
         picture(p, x, y, v, 156 if v.startswith(("portrait:", "puppies-", "monsters-")) else 130)
     elif kind == "noun":
@@ -392,6 +426,7 @@ def draw_answer(p, x, y, answer, lang, tile=1):
 
 def answers(img, sid, qs, lid, lang):
     side = m.CELL * m.CM / SCALE
+    size = word_size(qs, lang)
     for row, y in zip(lid, m.LID_ROWS):
         for tile, x in zip(row, m.COLS):
             field = family(sid, tile - 1)
@@ -400,4 +435,4 @@ def answers(img, sid, qs, lid, lang):
             u, v = x * m.CM / SCALE, (m.PH - y) * m.CM / SCALE
             with Detail(img, u - side / 2 - 2, v - side / 2 - 2, side + 4, side + 4, SCALE, 2) as p:
                 box(p, u, v, side, side, radius, WHITE, edge, 0.055 * m.CM / SCALE)
-                draw_answer(p, u, v, qs[tile - 1].answer, lang, tile)
+                draw_answer(p, u, v, qs[tile - 1].answer, lang, tile, size)

@@ -37,13 +37,13 @@ reopening (base towards the child):
 A tile placed in the lid row far from the hinge lands in the base row away from the hinge,
 same column. The printed pattern shows the opened base with the hinge at the top. A box
 turned over sideways ends with the hinge near the child, and the pattern stands on its head.
-24 of the 40 Atlas patterns and 26 of the 48 in the library look different that way round:
+26 of the 46 Atlas patterns and 26 of the 48 in the library look different that way round:
 turn the box until the hinge is at the top. Each pattern uses every tile back exactly once,
 which fixes the placement: `placement_of(pattern)` in `scripts/luek_model.py`.
 
 ## Twelve turns in the Picture Atlas
 
-`atlas_book.layout` assigns a distinct pattern to each of the 40 pages. The Atlas uses 37 entries of
+`atlas_book.layout` assigns a distinct pattern to each of the 46 pages. The Atlas uses 43 entries of
 `pattern_library()` and three more arrangements from `block_pattern`. The circle and square
 distinguish two sets of six when a clue or answer repeats in either language, or when choosing among
 twelve would be a second task. The other pages use one set of twelve. A grey hinge above each pattern

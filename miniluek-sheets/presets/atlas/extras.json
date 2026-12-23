@@ -5,22 +5,22 @@
     "steps": [
       [
         "Print",
-        "A4 landscape, in colour, actual size (100%). Page 3 shows whether your miniLÜK box fits. No box? Cut out the paper tiles on page 2."
+        "A4 landscape, in colour, actual size (100%). Page 7 shows whether your miniLÜK box fits. No box? Cut out the paper tiles on page 6."
       ],
       [
         "Play",
-        "Choose a page together and read the story aloud. Teach a new idea with real things first. If the second painting distracts, cover it. Ten minutes are plenty."
+        "Let the child pick a picture on page 3 and read the story aloud. Teach a new idea with real things first. If the second painting distracts, cover it. Ten minutes are plenty. Sheets {feather}, {voyage} and {swap} tell a story with missing words. Read it through once, then wait at each number."
       ],
       [
         "Place",
-        "The number beside a picture is the tile. How many tulips do you see above? Put tile 4 on the answer 2. Pink circle to pink circle, blue square to blue square. With a gold-rimmed number, choose from all twelve answers."
+        "The number beside a picture is the tile. How many tulips do you see above? Put tile 4 on the answer 2. Pink circle to pink circle, blue square to blue square. With a gold-rimmed number, choose from all twelve answers. A line under letters means that they make one sound (ee, sh)."
       ],
       [
         "Check",
         "Close the box and turn it over so the hinge is at the top, like the grey one above the little pattern. Open it. Do the colours and the pale corners match? Look at a mismatch together. Time for a break after six tiles? Leave them where they are and finish later."
       ]
     ],
-    "note": "The forty pages get harder in four steps of ten. Start where it is fun. One page a day is enough.",
+    "note": "The 46 sheets get harder in four steps. Start where it is fun. One sheet a day is enough.",
     "tiles": "Paper tiles for playing without a box",
     "paper": [
       [
@@ -40,7 +40,223 @@
       "Fit test: print at 100% (actual size). The line below must be 10 cm.",
       "Open the box, lay the clear lid on this sheet, hinge on the lower edge.",
       "Every frame should sit in the middle of one compartment. Cross in the first frame to cross in the sixth: 20.5 cm."
-    ]
+    ],
+    "map": {
+      "title": "Where to today?",
+      "line": "Pick a picture. When the tiles are done, colour in its star.",
+      "steps": [
+        "Look, listen, count to six",
+        "First sounds, first letters, first numerals",
+        "Up to ten, the whole alphabet",
+        "First words, first sums"
+      ],
+      "note": "One sheet a day is enough. Favourites can come round as often as you like."
+    },
+    "practice": {
+      "title": "Sheet by sheet",
+      "heads": [
+        "The child practises",
+        "A tip for the grown-up"
+      ],
+      "pages": {
+        "treats": [
+          "Same treat, same number (1–3), laid out differently",
+          "Move two real things apart. Still two?"
+        ],
+        "sleepy": [
+          "Hear a question, find the animal",
+          "Pointing counts as an answer."
+        ],
+        "ball": [
+          "Same shape in another size, colour and position",
+          "What stayed the same? Corners, sides, curves."
+        ],
+        "guests": [
+          "One gift for each guest (1–6)",
+          "Give everyone at the table one thing."
+        ],
+        "tents": [
+          "Which animal has this outline?",
+          "Make shadow animals with your hands."
+        ],
+        "pillows": [
+          "Fingers or stars → die (1–6)",
+          "Show the number on real hands."
+        ],
+        "rhymes": [
+          "Which picture rhymes?",
+          "Say both words aloud."
+        ],
+        "balloons": [
+          "More spots, first clearly more, then only just",
+          "Pair the spots off one by one."
+        ],
+        "windows": [
+          "The same place among nine windows",
+          "Say it: top left, bottom right."
+        ],
+        "feather": [
+          "Hear a story, say the missing word",
+          "Read it all first. Then wait at each number."
+        ],
+        "drums": [
+          "Dots on a drum → raised fingers (1–6)",
+          "Clap the number."
+        ],
+        "starts": [
+          "Which picture starts with the same sound?",
+          "Stretch the first sound: mmm-moon."
+        ],
+        "pearls": [
+          "Count a group → numeral (1–6)",
+          "Touch each once. The last number is the total."
+        ],
+        "toyshop": [
+          "The very same capital letter",
+          "Say its name and its sound: M says mmm."
+        ],
+        "acrobats": [
+          "Numeral → that many cookies or balloons (1–6)",
+          "Count out that many buttons."
+        ],
+        "seek": [
+          "Under, in, on, behind, between, in front of",
+          "Hide a toy and let the child ask."
+        ],
+        "necklaces": [
+          "What comes next in a two-part pattern?",
+          "Lay it again with other things: spoon, cup, spoon, cup."
+        ],
+        "picnic": [
+          "First sound → letter",
+          "Name the picture, then listen to its start."
+        ],
+        "lilypads": [
+          "Which leaf is the frog on? (1–6)",
+          "The first leaf after the flag is one."
+        ],
+        "kites": [
+          "Letter → picture with that first sound",
+          "Say the sound, not only the letter’s name."
+        ],
+        "carts": [
+          "Fewer spots, first clearly fewer, then one fewer",
+          "Say “more” and “fewer” about real things."
+        ],
+        "igloo": [
+          "First sound → letter card, mostly vowels",
+          "Stretch it: a-a-apple."
+        ],
+        "helpers": [
+          "What would help here?",
+          "Ask why. Other good ideas count, too."
+        ],
+        "tenframe": [
+          "Coins in a ten-frame → numeral (5–10)",
+          "Where is the five inside seven?"
+        ],
+        "partners": [
+          "Capital ↔ lowercase",
+          "Say “capital” and “lowercase”. “Big” can mean size."
+        ],
+        "umbrellas": [
+          "The larger numeral, first far apart, then close",
+          "What comes after three? The numeral row helps."
+        ],
+        "washing": [
+          "Which thing is of another kind?",
+          "What do the other three have in common?"
+        ],
+        "cocoa": [
+          "One more (1–6 → 2–7)",
+          "Cover the set, add one and ask."
+        ],
+        "storm": [
+          "Capital → lowercase, the rest of the alphabet",
+          "Meet the new letters one by one beforehand."
+        ],
+        "mice": [
+          "One less (2–7 → 1–6)",
+          "Take a real berry away first."
+        ],
+        "pear": [
+          "First sound → lowercase letter",
+          "Let the child choose what to name first."
+        ],
+        "farm": [
+          "Count one kind in a busy picture (2–8)",
+          "Choose a starting point. Cross off each one you count."
+        ],
+        "cablecar": [
+          "Beginning of a word → picture",
+          "Say it slowly: c … at. Which picture is it?"
+        ],
+        "lights": [
+          "Mend two gaps in a two-part pattern",
+          "Read the gaps from left to right."
+        ],
+        "voyage": [
+          "Say the missing word, find it by its first letter",
+          "Follow the whole word with a finger."
+        ],
+        "fairies": [
+          "Two small sets together (2–5)",
+          "Count all the jewels. What does 1+2 mean?"
+        ],
+        "riddles": [
+          "A riddle with two or three features, often with “no”",
+          "Take turns to invent one."
+        ],
+        "boats": [
+          "Five on board. How many are hiding?",
+          "Show five fingers. Keep up one for each you see."
+        ],
+        "nightpost": [
+          "Whole word → picture",
+          "Cover the pictures. Sound it out from left to right."
+        ],
+        "hop": [
+          "Hop on from a number, as the die says (up to 10)",
+          "Say only the new stones: six, seven."
+        ],
+        "farmyard": [
+          "Picture → whole word",
+          "Name the pictures first."
+        ],
+        "wings": [
+          "The mirrored wing",
+          "Fold a painted paper butterfly."
+        ],
+        "dominoes": [
+          "Whole word → picture, some start alike",
+          "Read to the last letter."
+        ],
+        "bells": [
+          "A written sum → total (2–7)",
+          "Show one number on each hand."
+        ],
+        "swap": [
+          "The missing word, always two start alike",
+          "Read the finished sentence together."
+        ],
+        "pyjamas": [
+          "Letter card → picture with that first sound",
+          "Say the sound: nnn. Then: nnn-nose."
+        ]
+      },
+      "note": "The studies behind the sheets: github.com/micuintus/miniluek-sheets"
+    },
+    "cover": {
+      "title": [
+        "Nia’s",
+        "Picture Atlas"
+      ],
+      "line": [
+        "46 sheets, 552 questions",
+        "and a mouse holding on to her hat"
+      ],
+      "for": "for {}"
+    }
   },
   "de": {
     "title": "Nias Bilderatlas",
@@ -48,22 +264,22 @@
     "steps": [
       [
         "Drucken",
-        "A4 quer, in Farbe, in Originalgröße (100 %). Seite 3 zeigt, ob Ihr miniLÜK-Kasten passt. Kein Kasten im Haus? Auf Seite 2 sind Plättchen zum Ausschneiden."
+        "A4 quer, in Farbe, in Originalgröße (100 %). Seite 7 zeigt, ob Ihr miniLÜK-Kasten passt. Kein Kasten im Haus? Auf Seite 6 sind Plättchen zum Ausschneiden."
       ],
       [
         "Spielen",
-        "Suchen Sie gemeinsam ein Blatt aus und lesen Sie die Geschichte vor. Zeigen Sie Neues erst mit echten Dingen. Lenkt das zweite Bild ab, decken Sie es zu. Zehn Minuten reichen."
+        "Das Kind sucht auf Seite 3 ein Bild aus, Sie lesen die Geschichte vor. Zeigen Sie Neues erst mit echten Dingen. Lenkt das zweite Bild ab, decken Sie es zu. Zehn Minuten reichen. Auf den Blättern {feather}, {voyage} und {swap} hat eine Geschichte Lücken. Lesen Sie erst alles vor, dann warten Sie bei jeder Nummer."
       ],
       [
         "Legen",
-        "Die Nummer am Bild ist das Plättchen. Wie viele Tulpen sind oben zu sehen? Plättchen 4 kommt auf die Antwort 2. Rosa Kreis zu rosa Kreis, blaues Quadrat zu blauem Quadrat. Bei Nummern mit Goldrand stehen alle zwölf Antworten zur Wahl."
+        "Die Nummer am Bild ist das Plättchen. Wie viele Tulpen sind oben zu sehen? Plättchen 4 kommt auf die Antwort 2. Rosa Kreis zu rosa Kreis, blaues Quadrat zu blauem Quadrat. Bei Nummern mit Goldrand stehen alle zwölf Antworten zur Wahl. Ein Strich unter Buchstaben heißt: Sie klingen zusammen (au, sch)."
       ],
       [
         "Prüfen",
-        "Schließen Sie den Kasten und drehen Sie ihn so um, dass das Scharnier oben liegt, wie das graue über dem kleinen Muster. Stimmen Farben und helle Ecken? Schauen Sie Fehler gemeinsam an. Pause nach sechs Plättchen? Einfach liegen lassen und später weiterspielen."
+        "Schließen Sie den Kasten und drehen Sie ihn so um, dass das Scharnier oben liegt, wie das graue über dem kleinen Muster. Klappen Sie ihn auf. Stimmen Farben und helle Ecken? Schauen Sie Fehler gemeinsam an. Pause nach sechs Plättchen? Einfach liegen lassen und später weiterspielen."
       ]
     ],
-    "note": "Die vierzig Blätter werden in vier Stufen zu je zehn schwerer. Fangen Sie an, wo es Spaß macht. Ein Blatt am Tag genügt.",
+    "note": "Die 46 Blätter werden in vier Stufen schwerer. Fangen Sie an, wo es Spaß macht. Ein Blatt am Tag genügt.",
     "tiles": "Papierplättchen zum Spielen ohne Kasten",
     "paper": [
       [
@@ -83,6 +299,222 @@
       "Passtest: mit 100 % drucken (tatsächliche Größe). Die Linie unten muss 10 cm lang sein.",
       "Kasten aufklappen und den durchsichtigen Deckel so auf das Blatt legen, dass das Scharnier unten liegt.",
       "Jeder Rahmen liegt mittig in einem Fach. Mitte des ersten bis Mitte des sechsten Rahmens: 20,5 cm."
-    ]
+    ],
+    "map": {
+      "title": "Wohin heute?",
+      "line": "Such dir ein Bild aus. Wenn alle Plättchen liegen, mal seinen Stern aus.",
+      "steps": [
+        "Schauen, zuhören, bis sechs zählen",
+        "Erste Laute, erste Buchstaben, erste Zahlen",
+        "Bis zehn und das ganze Alphabet",
+        "Erste Wörter, erste Rechnungen"
+      ],
+      "note": "Ein Blatt am Tag genügt. Lieblingsbilder dürfen immer wieder drankommen."
+    },
+    "practice": {
+      "title": "Was jedes Blatt übt",
+      "heads": [
+        "Das übt das Kind",
+        "Tipp für die Großen"
+      ],
+      "pages": {
+        "treats": [
+          "Gleiche Sorte, gleich viele (1–3), anders gelegt",
+          "Zwei echte Dinge auseinanderschieben. Immer noch zwei?"
+        ],
+        "sleepy": [
+          "Frage hören, Tier im Bild finden",
+          "Zeigen gilt als Antwort."
+        ],
+        "ball": [
+          "Dieselbe Form in anderer Größe, Farbe und Lage",
+          "Was ist gleich geblieben? Ecken, Seiten, Bögen."
+        ],
+        "guests": [
+          "Für jeden Gast ein Geschenk (1–6)",
+          "Jedem am Tisch eine Sache geben."
+        ],
+        "tents": [
+          "Zu welchem Tier gehört der Umriss?",
+          "Mit den Händen Schattentiere machen."
+        ],
+        "pillows": [
+          "Finger oder Sterne → Würfel (1–6)",
+          "Die Zahl mit echten Fingern zeigen."
+        ],
+        "rhymes": [
+          "Welches Bild reimt sich?",
+          "Beide Wörter laut sagen."
+        ],
+        "balloons": [
+          "Mehr Punkte, erst deutlich, dann knapp",
+          "Immer zwei Punkte zu einem Paar verbinden."
+        ],
+        "windows": [
+          "Derselbe Platz unter neun Fenstern",
+          "Dazu sagen: oben links, unten rechts."
+        ],
+        "feather": [
+          "Geschichte hören, das fehlende Wort sagen",
+          "Erst ganz vorlesen. Dann bei jeder Nummer warten."
+        ],
+        "drums": [
+          "Punkte auf der Trommel → Finger (1–6)",
+          "Die Zahl klatschen."
+        ],
+        "starts": [
+          "Welches Bild fängt mit demselben Laut an?",
+          "Den ersten Laut langziehen: Mmm-Mond."
+        ],
+        "pearls": [
+          "Eine Gruppe zählen → Ziffer (1–6)",
+          "Jede einmal antippen. Die letzte Zahl sagt, wie viele."
+        ],
+        "toyshop": [
+          "Genau derselbe Großbuchstabe",
+          "Den Laut dazu sprechen: M macht mmm."
+        ],
+        "acrobats": [
+          "Ziffer → so viele Kekse oder Luftballons (1–6)",
+          "So viele Knöpfe abzählen."
+        ],
+        "seek": [
+          "Unter, in, auf, hinter, zwischen, vor",
+          "Ein Spielzeug verstecken, das Kind fragt."
+        ],
+        "necklaces": [
+          "Was kommt im Zweiermuster als Nächstes?",
+          "Mit anderen Dingen nachlegen: Löffel, Tasse, Löffel, Tasse."
+        ],
+        "picnic": [
+          "Erster Laut → Buchstabe",
+          "Erst das Bild benennen, dann auf den Anfang hören."
+        ],
+        "lilypads": [
+          "Auf welchem Blatt sitzt der Frosch? (1–6)",
+          "Das erste Blatt nach der Fahne ist eins."
+        ],
+        "kites": [
+          "Buchstabe → Bild mit diesem Anlaut",
+          "Den Laut sagen, nicht den Namen des Buchstabens."
+        ],
+        "carts": [
+          "Weniger Punkte, erst deutlich, dann nur einer",
+          "Bei echten Dingen „mehr“ und „weniger“ sagen."
+        ],
+        "igloo": [
+          "Erster Laut → Buchstabenkarte, meist Selbstlaute",
+          "Langziehen: O-o-oma."
+        ],
+        "helpers": [
+          "Was hilft hier?",
+          "Nach dem Warum fragen. Andere gute Ideen gelten auch."
+        ],
+        "tenframe": [
+          "Münzen im Zehnerfeld → Ziffer (5–10)",
+          "Wo steckt die Fünf in der Sieben?"
+        ],
+        "partners": [
+          "Großbuchstabe ↔ Kleinbuchstabe",
+          "Beide auf Zettel schreiben und Paare suchen."
+        ],
+        "umbrellas": [
+          "Die größere Zahl, erst deutlich, dann Nachbarn",
+          "Was kommt nach der Drei? Die Zahlenreihe hilft."
+        ],
+        "washing": [
+          "Was gehört nicht dazu?",
+          "Was haben die anderen drei gemeinsam?"
+        ],
+        "cocoa": [
+          "Eins mehr (1–6 → 2–7)",
+          "Zudecken, eins dazulegen und fragen."
+        ],
+        "storm": [
+          "Groß → klein, der Rest des Alphabets",
+          "Die neuen Buchstaben vorher einzeln kennenlernen."
+        ],
+        "mice": [
+          "Eins weniger (2–7 → 1–6)",
+          "Erst eine echte Beere wegnehmen."
+        ],
+        "pear": [
+          "Erster Laut → kleiner Buchstabe",
+          "Das Kind sucht aus, was es zuerst benennt."
+        ],
+        "farm": [
+          "Eine Sorte im Wimmelbild zählen (2–8)",
+          "Einen Anfang ausmachen. Gezähltes durchstreichen."
+        ],
+        "cablecar": [
+          "Wortanfang → Bild",
+          "Langsam vorsprechen: H … und. Welches Bild ist das?"
+        ],
+        "lights": [
+          "Zwei Lücken im Zweiermuster füllen",
+          "Die Lücken von links nach rechts lesen."
+        ],
+        "voyage": [
+          "Fehlendes Wort sagen, am ersten Buchstaben finden",
+          "Das ganze Wort mit dem Finger nachfahren."
+        ],
+        "fairies": [
+          "Zwei kleine Mengen zusammen (2–5)",
+          "Alles zählen. Was heißt 1+2?"
+        ],
+        "riddles": [
+          "Rätsel mit zwei oder drei Merkmalen, oft mit „kein“",
+          "Abwechselnd selbst eins ausdenken."
+        ],
+        "boats": [
+          "Fünf an Bord. Wie viele sind versteckt?",
+          "Fünf Finger. Für jedes sichtbare Tier bleibt einer oben."
+        ],
+        "nightpost": [
+          "Ganzes Wort → Bild",
+          "Bilder zudecken. Von links nach rechts zusammenziehen."
+        ],
+        "hop": [
+          "Von einer Zahl aus weiterhüpfen (bis 10)",
+          "Nur die neuen Steine zählen: sechs, sieben."
+        ],
+        "farmyard": [
+          "Bild → ganzes Wort",
+          "Erst die Bilder benennen."
+        ],
+        "wings": [
+          "Der gespiegelte Flügel",
+          "Einen Klecks-Schmetterling falten."
+        ],
+        "dominoes": [
+          "Ganzes Wort → Bild, manche fangen gleich an",
+          "Bis zum letzten Buchstaben lesen."
+        ],
+        "bells": [
+          "Geschriebene Aufgabe → Ergebnis (2–7)",
+          "An jeder Hand eine Zahl zeigen."
+        ],
+        "swap": [
+          "Fehlendes Wort, immer zwei fangen gleich an",
+          "Den fertigen Satz zusammen lesen."
+        ],
+        "pyjamas": [
+          "Buchstabenkarte → Bild mit diesem Anlaut",
+          "Den Laut sprechen: nnn. Dann: Nnn-Nase."
+        ]
+      },
+      "note": "Die Studien dahinter: github.com/micuintus/miniluek-sheets"
+    },
+    "cover": {
+      "title": [
+        "Nias",
+        "Bilderatlas"
+      ],
+      "line": [
+        "46 Blätter, 552 Fragen",
+        "und eine Maus, die ihren Hut festhält"
+      ],
+      "for": "für {}"
+    }
   }
 }
