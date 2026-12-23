@@ -7,15 +7,58 @@ from PIL import Image, ImageDraw, ImageFilter
 import miniluek as m
 from atlas_book import family, noun_picture
 from lane_scenes import shape_pts
-from moon_art import GOLD, INK, WHITE, Paper, window_map
 
 ART = m.ASSETS / "atlas"
 STICKERS = m.ASSETS / "stickers"
 PINK, BLUE = "#b42165", "#12589d"
+INK, TEAL, GOLD = "#202749", "#08776e", "#ffca48"
+WHITE, CREAM = "#ffffff", "#fff6dc"
 PAPER = "#fff9e9"
 WIDTH = 14.05
 HEIGHT = WIDTH * 544 / 810
 SCALE = m.CM * WIDTH / 810
+
+
+class Paper:
+    def __init__(self, img, scale):
+        self.img = img
+        self.d = ImageDraw.Draw(img)
+        self.scale = scale
+
+    def pt(self, x, y):
+        return round(x * self.scale), round(y * self.scale)
+
+    def oval(self, x, y, rx, ry, fill, edge=None, w=2):
+        self.d.ellipse([self.pt(x - rx, y - ry), self.pt(x + rx, y + ry)], fill, edge, round(w * self.scale))
+
+    def line(self, pts, colour, w):
+        self.d.line([self.pt(x, y) for x, y in pts], fill=colour, width=round(w * self.scale), joint="curve")
+
+    def poly(self, pts, fill, edge=None, w=2):
+        self.d.polygon([self.pt(x, y) for x, y in pts], fill)
+        if edge:
+            self.line(pts + pts[:1], edge, w)
+
+    def label(self, x, y, word, size, colour, limit=None, stroke=0, level=False):
+        d = self.d
+        word = str(word)
+        f = m.font(round(size * self.scale / m.CM, 3))
+        if limit and d.textlength(word, f) > limit * self.scale:
+            size *= limit * self.scale / d.textlength(word, f)
+            f = m.font(round(size * self.scale / m.CM, 3))
+        l, top, r, b = d.textbbox((0, 0), word, font=f)
+        if level:
+            # Centre a capital, so that all words of one page stand on the same line.
+            _, top, _, b = d.textbbox((0, 0), "H", font=f)
+        xx, yy = self.pt(x, y)
+        d.text(
+            (xx - (l + r) / 2, yy - (top + b) / 2),
+            word,
+            font=f,
+            fill=colour,
+            stroke_width=round(stroke * self.scale),
+            stroke_fill=CREAM,
+        )
 
 
 class Detail(Paper):
@@ -39,6 +82,14 @@ class Detail(Paper):
 
     def __exit__(self, *_):
         self.page.paste(self.img.resize(self.size, Image.LANCZOS), self.at)
+
+
+def mount(page, painting, x, y):
+    """Hang a painting on the page, with round corners."""
+    w, h = painting.size
+    mask = Image.new("L", (3 * w, 3 * h))
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, 3 * w - 1, 3 * h - 1), 3 * m.px(0.42), fill=255)
+    page.paste(painting, (m.px(x), m.px(y)), mask.resize((w, h), Image.LANCZOS))
 
 
 def write_line(d, x, top, value, size, colour, width, bold=True, align="l"):
@@ -265,6 +316,24 @@ def wing(p, x, y, kind, spots):
     for spot in spots.split("+"):
         u, v = look["spots"][spot]
         p.oval(x + (u - (a + c) / 2) * k, y + (v - (b + d) / 2) * k, look["dot"] * k, look["dot"] * k, SPOT)
+
+
+STAR = [(r * sin(i * pi / 5), -r * cos(i * pi / 5)) for i, r in enumerate([1.12, 0.54] * 5)]
+
+
+def window_map(p, x, y, window):
+    for k in range(9):
+        j, i = divmod(k, 3)
+        a, b = x + (i - 1) * 35, y + (j - 1) * 35
+        p.d.rounded_rectangle(
+            [p.pt(a - 16, b - 16), p.pt(a + 16, b + 16)],
+            round(4 * p.scale),
+            "#edf4ff",
+            "#506294",
+            round(1.7 * p.scale),
+        )
+        if k == window:
+            p.poly([(a + dx * 13, b + dy * 13) for dx, dy in STAR], GOLD, "#643919", 1.6)
 
 
 # Answer shapes: colour, size and turn differ from the patch. Neither blue nor pink, which name the fields.

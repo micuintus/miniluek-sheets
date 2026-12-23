@@ -5,12 +5,10 @@ import json
 from PIL import Image, ImageDraw, ImageOps
 
 import miniluek as m
-from atlas_art import BLUE, PINK, hinge, picture, write_line
+from atlas_art import BLUE, CREAM, GOLD, INK, PINK, TEAL, Paper, hinge, mount, picture, write_line
 from atlas_book import PAGES, PRESETS, layout
 from atlas_scenes import painting
 from luek_model import BACK, pattern_of
-from moon import paste_panel
-from moon_art import CREAM, GOLD, INK, TEAL, Paper
 
 TEXTS = json.loads((PRESETS / "atlas/extras.json").read_text(encoding="utf-8"))
 UPSIDE = {"BL": "TL", "TL": "BL", "BR": "TR", "TR": "BR"}
@@ -56,7 +54,7 @@ def block(d, x, y, header, body, colour, width=12.85, size=0.45, lead=0.61):
 def how_to_play(t):
     img, d = sheet("", t["note"])
     cover = ImageOps.fit(painting("nia"), (m.px(27.5), m.px(6.6)), Image.LANCZOS, centering=(0.5, 0.56))
-    paste_panel(img, cover, 1.08, 0.78)
+    mount(img, cover, 1.08, 0.78)
     write_line(d, 2.1, 2.1, t["title"], 1.04, GOLD, 14)
     write_line(d, 2.1, 3.8, t["tag"], 0.48, CREAM, 12.3)
     p = Paper(img, m.CM)

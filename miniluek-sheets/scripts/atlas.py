@@ -9,19 +9,21 @@ import miniluek as m
 from atlas_art import (
     BLUE,
     HEIGHT,
+    INK,
     PINK,
+    TEAL,
     WIDTH,
     Detail,
     answers,
     badge,
     control_pattern,
     hinge,
+    mount,
     write_line,
 )
 from atlas_book import PAGES, WHOLE, check, layout, turns
 from atlas_scenes import half_page
 from luek_model import pattern_of
-from moon_art import INK, TEAL
 
 FOOT = {
     "en": dict(
@@ -67,14 +69,6 @@ def questions(img, d, sid, qs):
         with Detail(img, (x + 0.05) / k, (y - 0.28) / k, 0.56 / k, 0.56 / k, m.CM * k) as p:
             badge(p, (x + 0.33) / k, y / k, sid, i)
         write_line(d, x + 0.83, y - 0.17, q.clue.value, 0.425, INK, WIDTH - 1.0, False)
-
-
-def mount(page, painting, x, y):
-    """Hang a painting on the page, with round corners."""
-    w, h = painting.size
-    mask = Image.new("L", (3 * w, 3 * h))
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, 3 * w - 1, 3 * h - 1), 3 * m.px(0.42), fill=255)
-    page.paste(painting, (m.px(x), m.px(y)), mask.resize((w, h), Image.LANCZOS))
 
 
 def render(sid, lang):

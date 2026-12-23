@@ -7,10 +7,14 @@ from PIL import Image, ImageChops, ImageDraw
 import miniluek as m
 from atlas_art import (
     ART,
+    GOLD,
+    INK,
     PAPER,
     SCALE,
     SPOT,
+    WHITE,
     WINGS,
+    Paper,
     badge,
     box,
     die,
@@ -24,7 +28,6 @@ from atlas_art import (
     sticker,
 )
 from atlas_book import PAGES
-from moon_art import GOLD, INK, WHITE, Paper
 
 # The painted surface that carries a clue: centre and half axes. Then the place of the tile number.
 SPOTS = {
@@ -974,10 +977,7 @@ def surface(p, plain, sid, i, scene, clue, lang):
 
 
 def painting(scene):
-    path = ART / f"{scene}.jpg"
-    if not path.exists():
-        path = m.ASSETS / "moon" / path.name
-    with Image.open(path) as src:
+    with Image.open(ART / f"{scene}.jpg") as src:
         return src.convert("RGB")
 
 
