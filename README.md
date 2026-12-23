@@ -22,10 +22,6 @@ picture ask twelve questions. The child answers all of them, one tile at a time.
 |---|---|---|
 | **Picture Atlas**, 40 pages | [Atlas-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-en.pdf) | [Atlas-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-de.pdf) |
 | **How to play**, paper tiles, fit test | [Atlas-HowTo-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-HowTo-en.pdf) | [Atlas-HowTo-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-HowTo-de.pdf) |
-| Two-player book: **the moon’s lost lullaby**, 16 pages | [Lullaby-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Lullaby-en.pdf) | [Lullaby-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Lullaby-de.pdf) |
-| Its chooser and rules | [Lullaby-Start-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Lullaby-Start-en.pdf) | [Lullaby-Start-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Lullaby-Start-de.pdf) |
-| Its read-aloud pages | [Lullaby-Stories-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Lullaby-Stories-en.pdf) | [Lullaby-Stories-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Lullaby-Stories-de.pdf) |
-| Two-player book: **the Flying Hat**, 16 pages | [Flying-Hat-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Flying-Hat-en.pdf) | [Flying-Hat-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Flying-Hat-de.pdf) |
 
 No box? Cut out the paper tiles in the how-to sheet. Not sure about the size? Print its fit test first.
 
@@ -66,6 +62,8 @@ python3 scripts/atlas.py --only 2,15,35 -o First.pdf
 his lullaby. Pick a picture from the [storybook cover](docs/nia-chooser.jpg) and catch a sound
 for him.
 
+**Download:** English: [book](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-en.pdf), [chooser and rules](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-Start-en.pdf), [read-aloud pages](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-Stories-en.pdf). Deutsch: [Buch](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-de.pdf), [Übersicht und Regeln](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-Start-de.pdf), [Vorleseseiten](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-Stories-de.pdf).
+
 ![The feather slide: the child supplies six missing words while the adult reads](docs/nia-feather.jpg)
 
 Read up to the first number: “The …” Find the animal wearing the hat. Is the word *fox* or
@@ -95,6 +93,8 @@ What happens to the cherry after *The Feather Slide*? The [second book](docs/fly
 opens with that scene and continues through five new adventures. Each chapter has six
 missing words. Turn the sheet over to read the completed story and see the surprise.
 There’s a place at the end for the child to draw Nia a hat.
+
+**Download:** [English](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Flying-Hat-en.pdf), [Deutsch](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Flying-Hat-de.pdf).
 
 Print all 16 pages in order on eight loose A4 sheets, landscape, actual size, double-sided
 with **short-edge binding**. Keep the inside cover (page 2) beside the box. Here the adult
