@@ -1,6 +1,6 @@
 {
   "name": "@micuintus/miniluek-sheets",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "Nia’s Picture Atlas: 46 picture pages for the miniLÜK box in English and German. With a generator for your own sheets and an agent skill.",
   "keywords": [
     "pi-package",
