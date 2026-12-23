@@ -244,7 +244,7 @@ def draw_fingers(img, d, n, cx, cy, k, start="index"):
         paste(img, hand_sprite(n, "left", start), cx, cy, box=(2.6 * k, 2.6 * k))
     else:
         paste(img, hand_sprite(5, "left", start), cx - 0.72 * k, cy, box=(1.4 * k, 2.4 * k))
-        paste(img, hand_sprite(n - 5, "right", start), cx + 0.72 * k, cy, box=(1.4 * k, 2.4 * k))
+        paste(img, hand_sprite(n - 5, "right", "thumb"), cx + 0.72 * k, cy, box=(1.4 * k, 2.4 * k))
 
 
 def draw_jewelbox(img, d, n, cx, cy, k, fam=None):

@@ -151,8 +151,8 @@ Per sheet: `title`, optional `goal` (small grey line for adults) and `prompt`, `
   be the easiest wrong match); `check` and `build` stop otherwise. `plus_one` sheets are exempt:
   there the equal set is the intended lure.
 - Kinds: any picture from `kinds`, plus `princess` (drawn full-body figures), `dice`,
-  `numeral`, `fingers` (left hand first; `"fingers": "index"` counts index = 1 to thumb = 5,
-  `"thumb"` thumb = 1; 6–10 with the second hand), `jewelbox`
+  `numeral`, `fingers` (left hand first; with `"fingers": "index"` or `"thumb"` one to three start
+  there; four has no thumb, and from six on the second hand starts with it), `jewelbox`
   (ten-frame with gems, stars in the blue family), `path` (princess, or frog in the blue
   family, on square *n* of a 6-square path), and picture-sheet tokens: `pearl` (in shells),
   `yarn` and `bone` (scattered on rugs), `snowflake` (in snow globes), `tower` (linking cubes).

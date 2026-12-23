@@ -53,7 +53,7 @@ the tables below.
 | S1 Same thing, same number | 1–3 at a glance; the number stays when the objects move | four kinds; the answer shows the same objects rearranged | subitizing (Clements et al. 2019 [E]); same objects before different objects (Mix 2008 [E]); same number in a new arrangement; conservation itself is trained with objects; the content list is the MILE one [G] |
 | S2 Princesses → cupcakes, frogs → crowns | counting one by one, "how many" | up to six; answers in another layout | one-to-one counting content (Nelson & McMaster 2019 [M]); counting interventions (Akther et al. 2025 [M]) |
 | S3 Dice → hearts and stars | dice patterns, checked by counting | hearts and stars in rows, not dice patterns | grouping not yet used in kindergarten (Starkey & McCandliss 2014 [E]) |
-| S4 Fingers and stars → dice | finger patterns, shown on the child's own fingers | left hand first; counting from the index finger or the thumb, set per preset | finger training (Poletti et al. 2025 [R]); finger patterns for part-whole (Kullberg et al. 2020 [R]); thumb-first, the German preset's default, is the common Western habit (Lindemann et al. 2011 [C]); index-first, the English preset's default, is a convention choice |
+| S4 Fingers and stars → dice | finger patterns, shown on the child's own fingers | left hand first; one to three start with the index finger or the thumb, set per preset; four has no thumb, six is a hand and a thumb | finger training (Poletti et al. 2025 [R]); finger patterns for part-whole (Kullberg et al. 2020 [R]); most German and British adults show one, three, four and six this way (Cipora et al. 2023 [E]); when counting, most Western adults start with the thumb (Lindemann et al. 2011 [C]) |
 | S5 Who has more dots? | comparing by sight | ratios 2 : 1 and more; one dot size; each animal wins once and loses once | comparing (Frye et al. 2013 [G]); ratio limits (Halberda & Feigenson 2008 [E]); size cues (Leibovich et al. 2017 [E]) |
 | S6 How many? Find the number | quantity to numeral | pink and blue numerals | quantity-number level (Krajewski & Schneider 2009 [C]) |
 | S7 Find the dice for each number | numeral to quantity | the reverse direction on its own sheet | both directions (Mundy & Gilmore 2009 [E]) |
@@ -320,6 +320,12 @@ decoration out of the stations. The trial gains came from trained
   [doi:10.1177/0022022111406254](https://doi.org/10.1177/0022022111406254). "most Western
   individuals started counting with the left hand and associated the number 1 with their
   thumb".
+
+- [E] **Cipora, Gashaj, Gridley, Soltanlou & Nuerk 2023.** Cultural similarities and specificities of
+  finger counting and montring: evidence from Amazon Tsimane' people. *Acta Psychol* 239:104009.
+  [doi:10.1016/j.actpsy.2023.104009](https://doi.org/10.1016/j.actpsy.2023.104009). Table 3 of the
+  [preprint](https://doi.org/10.31234/osf.io/suhej): one was the index finger for 97% of 61 British adults and the
+  thumb for 63% of 60 German adults, four had no thumb for 98% and 88%, six was a hand and a thumb for 77% and 95%.
 
 ### Comparing and the number line
 

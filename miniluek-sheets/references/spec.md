@@ -27,7 +27,7 @@
 |---|---|
 | `id` | short sheet id, printed small at the lower left; goal lines and `build --only` use it |
 | `language` | `en` or `de` (labels at the bottom and in the fit test) |
-| `fingers` | set level or per sheet: `index` (index finger = 1, thumb = 5, the default) or `thumb` (thumb = 1); `build --fingers` overrides it |
+| `fingers` | set level or per sheet: one to three start with the `index` finger (the default) or with the `thumb`; from four on both look alike; `build --fingers` overrides it |
 | `title` | one or two lines, read aloud by the adult |
 | `goal` | optional grey line for adults |
 | `prompt` | optional coloured line next to the example |
