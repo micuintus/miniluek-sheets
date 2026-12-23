@@ -90,9 +90,9 @@ python3 scripts/miniluek.py build presets/examples/schildkroeten.json -o schildk
 Für Pi: `pi install git:github.com/micuintus/miniluek-sheets`. Für andere Agenten den Ordner `miniluek-sheets/` in
 deren Skill-Ordner kopieren.
 
-Der ursprüngliche Kurs mit 43 Blättern: [zahlen-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.3/zahlen-de.pdf),
-[buchstaben-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.3/buchstaben-de.pdf),
-[logik-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.3/logik-de.pdf).
+Der ursprüngliche Kurs mit 43 Blättern: [zahlen-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.4/zahlen-de.pdf),
+[buchstaben-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.4/buchstaben-de.pdf),
+[logik-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.4/logik-de.pdf).
 
 ## Lizenzen
 

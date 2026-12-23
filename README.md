@@ -115,9 +115,9 @@ letters pair plain sheets that teach with picture sheets that review; logic is p
 
 | Lane | Sheets | Story | English | Deutsch |
 |---|---|---|---|---|
-| Numbers | 13 plain (S1–S13) and 14 circus sheets | a day at the unicorn circus | [numbers-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.3/numbers-en.pdf) | [zahlen-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.3/zahlen-de.pdf) |
-| Letters | 6 plain (A1–A6) and 6 sea-post sheets | the mermaid's sea post | [letters-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.3/letters-en.pdf) | [buchstaben-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.3/buchstaben-de.pdf) |
-| Logic | 4 sheets | the ice palace | [logic-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.3/logic-en.pdf) | [logik-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.3/logik-de.pdf) |
+| Numbers | 13 plain (S1–S13) and 14 circus sheets | a day at the unicorn circus | [numbers-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.4/numbers-en.pdf) | [zahlen-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.4/zahlen-de.pdf) |
+| Letters | 6 plain (A1–A6) and 6 sea-post sheets | the mermaid's sea post | [letters-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.4/letters-en.pdf) | [buchstaben-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.4/buchstaben-de.pdf) |
+| Logic | 4 sheets | the ice palace | [logic-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.4/logic-en.pdf) | [logik-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/download/v2.3.4/logik-de.pdf) |
 
 ![The tightrope act: count the spots from the flag](docs/numbers-c9.png)
 
