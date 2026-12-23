@@ -1,0 +1,12 @@
+{
+  "title": "My first sheet",
+  "language": "en",
+  "sheets": [{
+    "id": "1",
+    "title": ["Pink dice get turtles,", "blue dice get octopuses."],
+    "goal": "Counting to 6",
+    "rule": {"type": "pair", "pairs": [["dice", "turtle"], ["dice", "octopus"]]},
+    "tasks": ["dice:4@0", "dice:1@0", "dice:6@0", "dice:2@0", "dice:5@0", "dice:3@0",
+              "dice:3@1", "dice:5@1", "dice:2@1", "dice:6@1", "dice:1@1", "dice:4@1"]
+  }]
+}

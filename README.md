@@ -1,10 +1,14 @@
-# Nia’s Picture Atlas
+# Nia’s Picture Atlas and the miniLÜK sheet generator
 
-**Forty picture pages for the miniLÜK box, in English and German.** On every page something is
-going on: a pillow spell, a topsy-turvy race, hide-and-seek at Grandma’s. Twelve numbers in the
-picture ask twelve questions. The child answers all of them, one tile at a time.
+**English** · [Deutsch](README.de.md)
 
-![A dreadful morning: what would help the cat, the wet bear and the hedgehog?](docs/atlas-helpers.jpg)
+**46 picture pages to print for the miniLÜK box, and a generator for sheets of your own.** On every
+Atlas page something is going on: a pillow spell, a topsy-turvy race, a mouse with a cherry for a hat. Twelve
+numbers ask twelve questions, and the child answers all of them.
+
+**[Download the Atlas](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-en.pdf)** · [Cover, rules, star map, skills, paper tiles, fit test](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-HowTo-en.pdf) · [Make your own sheets](#make-your-own-sheets)
+
+![Nia flies through the night on a giant cherry, the mouse holds on, the fox looks up](docs/atlas-cover.jpg)
 
 ## Play
 
@@ -16,32 +20,77 @@ picture ask twelve questions. The child answers all of them, one tile at a time.
 3. After six tiles you can take a break. After twelve, close the box, turn it over so that the hinge is
    at the top, and open it. Does it look like the little pattern on the page?
 
-## Download
-
-| | English | Deutsch |
-|---|---|---|
-| **Picture Atlas**, 40 pages | [Atlas-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-en.pdf) | [Atlas-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-de.pdf) |
-| **How to play**, paper tiles, fit test | [Atlas-HowTo-en.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-HowTo-en.pdf) | [Atlas-HowTo-de.pdf](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-HowTo-de.pdf) |
+![A dreadful morning: what would help the cat, the wet bear and the hedgehog?](docs/atlas-helpers.jpg)
 
 No box? Cut out the paper tiles in the how-to sheet. Not sure about the size? Print its fit test first.
 
-## Forty pages in four steps
+## Where to today?
+
+The star map in the how-to sheet has a little picture from every page. The child picks one and colours in its star
+afterwards. One page a day is plenty, and favourites may come round again.
+
+![The star map: 46 little pictures, each with a star to colour in](docs/atlas-map.jpg)
 
 | Step | Pages | What comes up |
 |---|---|---|
-| 1 Look, listen, count to six | 1–10 | same amounts, [a bedtime search](docs/atlas-sleepy.jpg), shapes, nine windows, [fingers and dice](docs/atlas-pillows.jpg), rhymes, more, shadows |
-| 2 First numerals, first letters | 11–20 | capitals, [counting pearls](docs/atlas-pearls.jpg), [hide-and-seek](docs/atlas-seek.jpg) with *under* and *behind*, first sounds, necklaces, fewer, what would help? |
-| 3 Up to ten, both cases | 21–30 | [counting in a busy picture](docs/atlas-farm.jpg), vowels, larger numbers, odd one out, one more, one less, ten in a chest |
-| 4 First sums, first words | 31–40 | [fairy sums to five](docs/atlas-fairies.jpg), word beginnings, who is hiding, riddles, [roll and hop](docs/atlas-hop.jpg), whole words, [mirror wings](docs/atlas-wings.jpg), sums to seven |
+| 1 Look, listen, count to six | 1–11 | same amounts, [a bedtime search](docs/atlas-sleepy.jpg), shapes, shadows, [fingers and dice](docs/atlas-pillows.jpg), rhymes, more, [nine princesses in nine windows](docs/atlas-windows.jpg), a story with gaps |
+| 2 First sounds, first letters, first numerals | 12–23 | [what starts with the same sound?](docs/atlas-starts.jpg), [counting pearls](docs/atlas-pearls.jpg), capitals, [hide-and-seek](docs/atlas-seek.jpg) with *under* and *behind*, necklaces, letters for first sounds, fewer, what would help? |
+| 3 Up to ten, the whole alphabet | 24–35 | ten in a chest, capitals and lowercase, larger numbers, odd one out, one more, [letters overboard](docs/atlas-storm.jpg), [the dragon’s letter patches](docs/atlas-pyjamas.jpg), one less, word beginnings, [counting in a busy picture](docs/atlas-farm.jpg) |
+| 4 First words, first sums | 36–46 | the story goes to the circus, [fairy sums to five](docs/atlas-fairies.jpg), riddles, who is hiding, whole words, [roll and hop](docs/atlas-hop.jpg), [mirror wings](docs/atlas-wings.jpg), sums to seven, [how the story ends](docs/atlas-swap.jpg) |
 
-![All forty pages](docs/atlas-overview.jpg)
+Numbers, letters and puzzles take turns. Rhymes come before first sounds, first sounds before letters, and every
+letter before the first whole word. No numeral is asked for before it has been counted. The program checks this
+for every page. The order is still only a suggestion: if the child wants the dragon first, start with the dragon.
 
-Numbers, letters and puzzles take turns. One page a day is plenty. The order is a suggestion:
-if the child wants the dragon first, start with the dragon.
+Two pages of the how-to sheet list what each page practises, with a tip for the grown-up.
+[The research behind it](miniluek-sheets/presets/atlas/research.md) says what is well supported and what is our own idea.
 
-[What each page practises, what to try away from it, and the research](miniluek-sheets/presets/atlas/research.md).
+**One story runs through the Atlas.** A mouse slides down a feather and lands with a cherry on her head. You read aloud and
+stop at each number. The child says the missing word and finds it, first as a picture, later in print.
 
-## Make the Atlas
+![The story begins: twelve missing words, twelve pictures](docs/atlas-story.jpg)
+
+## Make your own sheets
+
+Write twelve tasks into a small text file. The generator draws the page, works out the answers and adds a
+control pattern that matches the tiles in the real box. This is [a complete sheet](miniluek-sheets/presets/examples/turtles.json):
+
+```json
+{
+  "title": "My first sheet",
+  "language": "en",
+  "sheets": [{
+    "id": "1",
+    "title": ["Pink dice get turtles,", "blue dice get octopuses."],
+    "goal": "Counting to 6",
+    "rule": {"type": "pair", "pairs": [["dice", "turtle"], ["dice", "octopus"]]},
+    "tasks": ["dice:4@0", "dice:1@0", "dice:6@0", "dice:2@0", "dice:5@0", "dice:3@0",
+              "dice:3@1", "dice:5@1", "dice:2@1", "dice:6@1", "dice:1@1", "dice:4@1"]
+  }]
+}
+```
+
+```bash
+git clone https://github.com/micuintus/miniluek-sheets && cd miniluek-sheets/miniluek-sheets
+python3 -m pip install pillow
+python3 scripts/miniluek.py check presets/examples/turtles.json
+python3 scripts/miniluek.py build presets/examples/turtles.json -o turtles.pdf
+```
+
+![The finished sheet: dice at the top, turtles and octopuses below, the control pattern between them](docs/own-sheet.png)
+
+- **Tasks:** matching, “one more”, the same amount in another layout, comparing, letters, first sounds, short words.
+- **Pictures:** dice, finger patterns, numerals, a ten-frame, a number path, princesses and more than 100 emoji. `python3 scripts/miniluek.py kinds` lists them.
+- **Checks:** `check` stops you when two answers look the same or a pattern would not work in the box.
+
+[All fields and picture scenes](miniluek-sheets/references/spec.md) · [Box measurements and tile backs](miniluek-sheets/references/format.md)
+
+**With an AI agent** you only have to ask: “Make miniLÜK sheets: dice and numbers 1–6, with unicorns.” For Pi, run
+`pi install git:github.com/micuintus/miniluek-sheets`. For other agents, copy the `miniluek-sheets/` directory
+into the agent’s skills folder.
+
+<details>
+<summary>Build the Atlas yourself</summary>
 
 From the repository root with Python 3.9+:
 
@@ -51,100 +100,15 @@ python3 -m pip install pillow
 python3 scripts/atlas.py -o Atlas-en.pdf
 python3 scripts/atlas.py --language de -o Atlas-de.pdf
 python3 scripts/atlas.py --extras -o Atlas-HowTo-en.pdf
-python3 scripts/atlas.py --only 2,15,35 -o First.pdf
+python3 scripts/atlas.py --only 2,10,41 -o First.pdf
 ```
 
-`--extras` makes the how-to sheet: how to play, twelve paper tiles and the fit test. `--only` takes page numbers.
+`--extras` makes the how-to sheet: cover, rules, star map, what each page practises, twelve paper tiles and the fit test. `--only` takes page numbers.
 
-## Two-player companion: Nia and the moon’s lost lullaby
-
-**16 picture stories for the miniLÜK box, in English and German.** The moon has forgotten
-his lullaby. Pick a picture from the [storybook cover](docs/nia-chooser.jpg) and catch a sound
-for him.
-
-**Download:** English: [book](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-en.pdf), [chooser and rules](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-Start-en.pdf), [read-aloud pages](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-Stories-en.pdf). Deutsch: [Buch](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-de.pdf), [Übersicht und Regeln](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-Start-de.pdf), [Vorleseseiten](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Lullaby-Stories-de.pdf).
-
-![The feather slide: the child supplies six missing words while the adult reads](docs/nia-feather.jpg)
-
-Read up to the first number: “The …” Find the animal wearing the hat. Is the word *fox* or
-*fog*? The child puts tile 1 on the word they choose. You play the moon. Put tile 12, the
-number beside the crescent, on the remaining word. Read on.
-
-### Play one page of the lullaby
-
-Print **A4 landscape at 100%**. Lay the clear lid on the answers, hinge along the bottom edge.
-The child gets tiles 1–6. Each clue has two neighbouring choices with its number. On each turn
-you cover the other picture with the indicated moon tile, even after a wrong choice. After six
-turns the box is full. Close, turn over with the hinge at the top and open. Compare the colours
-**and the pale corners**.
-
-- **First game:** patch the dragon’s pyjamas (01) or rescue the blueberries (02).
-- **Reading:** finish the fox’s story (10) or deliver a wish at the [dream tree](docs/nia-tree.jpg)
-  (14). The optional read-aloud PDF shows what happens next.
-- **Logic:** match a pair of stitches (12) before continuing a chain (12b). The nine windows
-  in the ice palace (13) ask a different question: where is the princess?
-- **Addition:** one more marshmallow (11), spots on two wings (15), then sums on bells (16).
-
-[What to try first, where a shortcut works and the evidence for each story](miniluek-sheets/presets/moon/research.md).
-
-## Nia and the Flying Hat
-
-What happens to the cherry after *The Feather Slide*? The [second book](docs/flying-hat.jpg)
-opens with that scene and continues through five new adventures. Each chapter has six
-missing words. Turn the sheet over to read the completed story and see the surprise.
-There’s a place at the end for the child to draw Nia a hat.
-
-**Download:** [English](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Flying-Hat-en.pdf), [Deutsch](https://github.com/micuintus/miniluek-sheets/releases/download/nia-books-1.0/Flying-Hat-de.pdf).
-
-Print all 16 pages in order on eight loose A4 sheets, landscape, actual size, double-sided
-with **short-edge binding**. Keep the inside cover (page 2) beside the box. Here the adult
-lays out the moon tiles once per chapter: **12, 7, 9, 8, 11, 10**. Only the child’s numbers
-appear in the word boxes. This order belongs to *The Flying Hat*, not the first book.
-
-[How to read together and what the evidence supports](miniluek-sheets/presets/flying-hat/research.md).
-
-## Make the two-player books
-
-From a checkout, with Python 3.9+:
-
-```bash
-cd miniluek-sheets
-python3 -m pip install pillow
-python3 scripts/moon.py --guide -o Start-en.pdf
-python3 scripts/moon.py -o Nia-en.pdf
-python3 scripts/moon.py --stories -o Stories-en.pdf
-python3 scripts/moon.py --language de -o Nia-de.pdf
-python3 scripts/moon.py --only 7,9 --again -o Encore.pdf
-python3 scripts/flying_hat.py -o Flying-Hat-en.pdf
-python3 scripts/flying_hat.py --language de -o Flying-Hat-de.pdf
-```
-
-For `moon.py`, use `--language de` on the guide and stories too. `--only` takes page numbers in play order.
-`--again` makes the b sheets with different answers or clues and a different pattern.
-Ten have another illustration. `--fit` adds a fit test and `--key` appends the solutions.
-
-The read-aloud PDF goes with 10 (pages 1–2), 14 (3–4) and 14b (5–6). Save the second
-page of each pair for the end.
-
-### Play the music
-
-For [Peter and the Wolf](docs/nia-peter.png), a circle is a knee tap and a triangle is a clap.
-Three chimes count you in. Echo each character’s three beats in the quiet bar. This is
-an original waltz, not the orchestral score.
-
-```bash
-python3 -m pip install numpy
-python3 scripts/music_box.py -o 07-Waltz.wav
-python3 scripts/music_box.py --again -o 07b-Waltz.wav
-```
-
-### Agent skill
-
-For Pi: `pi install git:github.com/micuintus/miniluek-sheets`. For other agents, copy the
-`miniluek-sheets/` directory into the agent’s skills folder. [Box measurements and tile backs](miniluek-sheets/references/format.md).
+</details>
 
 <details>
-<summary>Original twelve-task course: 43 sheets, downloads and custom sets</summary>
+<summary>The original course: 43 sheets for numbers, letters and logic</summary>
 
 Three lanes ship ready to print, each in English and German, one story per lane. Numbers and
 letters pair plain sheets that teach with picture sheets that review; logic is picture sheets only:
@@ -162,8 +126,8 @@ both ways, scattered sets, a number path, comparing by counting and comparing nu
 ten-frame and "one more". The core order follows the What Works Clearinghouse practice guide,
 every step, sheet and rule mapped to its study ([research](miniluek-sheets/presets/numbers/research.md)).
 Each plain sheet S*n* is reviewed a week later by its circus sheet C*n* and checked once more
-with the plain sheet four weeks after mastery; C14, the party after the show, adds take-away. The German finger pictures count from the thumb, the English ones from
-the index finger (`--fingers` switches).
+with the plain sheet four weeks after mastery; C14, the party after the show, adds take-away. On one, two and three the German finger
+pictures start with the thumb, the English ones with the index finger (`--fingers` switches).
 
 The letters lane teaches letters, first sounds, word beginnings and short printed words; M2 reviews A2
 the other way round, M3–M6 review A3–A6 with new words, and M7 reads words in the reverse direction. A1
@@ -202,14 +166,6 @@ and compare with the printed pattern.
 
 Or ask your agent: "make miniLÜK sheets: dice and numbers 1–6, with unicorns".
 
-### Your own sets
-
-Copy a preset, edit titles and tasks, then `python3 scripts/miniluek.py check your-set.json`.
-Matching (one or two colour families), "one more", same-thing and comparing sheets (dots or
-numerals) are supported; pictures include drawn
-princesses, finger patterns, dice, numerals, a ten-frame, a number path and 109 emoji.
-Format and picture scenes: [spec](miniluek-sheets/references/spec.md).
-
 ### How it works
 
 - Geometry: compartment pitch 4.10 cm, measured and checked on a real box.
@@ -224,7 +180,7 @@ Format and picture scenes: [spec](miniluek-sheets/references/spec.md).
 
 Code and the drawn princesses and hands: MIT ([LICENSE](LICENSE)). Emoji: Noto Emoji by Google,
 SIL Open Font License 1.1. Font: Andika by SIL International, SIL Open Font License 1.1.
-Nia's illustrated backgrounds, the waltz, sources and licence texts: [NOTICE](NOTICE.md).
+Nia’s paintings, their sources and all licence texts: [NOTICE](NOTICE.md).
 
 Not affiliated with Westermann. miniLÜK and LÜK are trademarks of Westermann; the box and the
 original booklets are sold by them.

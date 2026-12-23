@@ -1,0 +1,12 @@
+{
+  "title": "Mein erstes Blatt",
+  "language": "de",
+  "sheets": [{
+    "id": "1",
+    "title": ["Zu rosa Würfeln gehören Schildkröten,", "zu blauen Kraken."],
+    "goal": "Zählen bis 6",
+    "rule": {"type": "pair", "pairs": [["dice", "turtle"], ["dice", "octopus"]]},
+    "tasks": ["dice:4@0", "dice:1@0", "dice:6@0", "dice:2@0", "dice:5@0", "dice:3@0",
+              "dice:3@1", "dice:5@1", "dice:2@1", "dice:6@1", "dice:1@1", "dice:4@1"]
+  }]
+}
