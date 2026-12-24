@@ -4,9 +4,10 @@
 
 **46 Bilderseiten zum Ausdrucken für den miniLÜK-Kasten und ein Generator für eigene Blätter.** Auf jeder
 Seite des Atlas ist etwas los: ein Kissenzauber, ein verkehrtes Rennen, eine Maus mit einer Kirsche als Hut. Zwölf
-Nummern stellen zwölf Fragen, und das Kind beantwortet sie alle.
+Nummern stellen zwölf Fragen, und das Kind beantwortet sie alle. Jede Seite baut auf
+[einer Studie oder einer Leitlinie](#die-wissenschaft-dahinter) auf.
 
-**[Atlas herunterladen](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-de.pdf)** · [Deckblatt, Spielanleitung, Sternenkarte, Übersicht, Papierplättchen, Passtest](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-HowTo-de.pdf) · [Eigene Blätter machen](#eigene-blätter-machen)
+**[Atlas herunterladen](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-de.pdf)** · [Deckblatt, Spielanleitung, Sternenkarte, Übersicht, Papierplättchen, Passtest](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-HowTo-de.pdf) · [Die Wissenschaft dahinter](#die-wissenschaft-dahinter) · [Eigene Blätter machen](#eigene-blätter-machen)
 
 ![Nia fliegt an einer riesigen Kirsche durch die Nacht, die Maus hält sich fest, der Fuchs staunt](docs/atlas-cover-de.jpg)
 
@@ -24,6 +25,23 @@ Nummern stellen zwölf Fragen, und das Kind beantwortet sie alle.
 Kein Kasten im Haus? In der Spielanleitung sind Papierplättchen zum Ausschneiden. Passt die Größe? Das zeigt der
 Passtest.
 
+## Die Wissenschaft dahinter
+
+Jede Seite baut auf einer Studie oder einer Leitlinie für frühes Lernen auf.
+**[Die vollständige Liste](miniluek-sheets/presets/atlas/research.md)** (englisch) nennt die Quelle für alle 46, meist mit Seitenzahl.
+
+| Im Atlas | Woher das kommt |
+|---|---|
+| **Erst Laute, dann Buchstaben:** Reime, dann gleiche Anlaute, dann Buchstaben | Die ersten zwei Schritte im [Vorschul-Leitfaden von 2022](https://files.eric.ed.gov/fulltext/ED621926.pdf) des What Works Clearinghouse, einer Stelle des US-Bildungsministeriums (S. 46–47). Starke Belege, neun Studien. |
+| **Zahlen Schritt für Schritt:** kleine Mengen, zählen, vergleichen, Ziffern, dann rechnen | Die fünf Schritte im [Mathe-Leitfaden von 2013](https://files.eric.ed.gov/fulltext/ED544376.pdf) derselben Stelle (S. 1). Mittlere Belege, 23 Studien. Die Reihenfolge selbst hat keine davon geprüft. |
+| **Eine Geschichte zum Zuhören,** mit einer Pause vor jedem fehlenden Wort | Für gemeinsames Lesen gibt es starke Belege, 17 Studien (Leitfaden 2022, S. 53). In [einem Versuch mit 60 Vorschulkindern](https://eric.ed.gov/?id=EJ1226484) half eine Pause vor dem neuen Wort beim Lernen. |
+| **Ruhiger Grund unter den meisten Mengen,** abseits vom Wimmelbild | Vorschulkinder [zählten schlechter](https://doi.org/10.1111/cdev.12028), wenn die Dinge sehr detailreich und schon vertraut waren. |
+| **Das Kind sucht aus,** und der Stern ist ein Tagebuch, keine Belohnung | In [41 Studien](https://eric.ed.gov/?id=EJ787695) steigerte eigene Auswahl die Motivation. Ein vorher versprochener Preis [senkte später das Interesse](https://eric.ed.gov/?id=EJ085275). |
+| **Zählhände:** auf Deutsch zuerst der Daumen, auf Englisch zuerst der Zeigefinger | So zeigten die meisten von [61 britischen und 60 deutschen Erwachsenen](https://doi.org/10.31234/osf.io/suhej) die Eins und die Drei. |
+
+Die Bewertungen gelten den Ratschlägen in den Leitfäden. **Den Atlas selbst hat noch niemand getestet.** Er übt, was das Kind
+schon mit echten Dingen, im Gespräch und beim Vorlesen kennengelernt hat.
+
 ## Wohin heute?
 
 Die Sternenkarte in der Spielanleitung zeigt von jeder Seite ein kleines Bild. Das Kind sucht sich eins aus und malt
@@ -38,12 +56,11 @@ danach seinen Stern aus. Ein Blatt am Tag genügt, und Lieblingsbilder dürfen i
 | 3 Bis zehn und das ganze Alphabet | 24–35 | zehn in der Truhe, groß und klein, größere Zahlen, was gehört nicht dazu, eins mehr, Buchstaben über Bord, der Drachenschlafanzug, eins weniger, Wortanfänge, Zählen im Wimmelbild |
 | 4 Erste Wörter, erste Rechnungen | 36–46 | die Geschichte geht zum Zirkus, Plus bis fünf, Rätsel, wer versteckt sich, ganze Wörter, Würfeln und Hüpfen, Spiegelflügel, Plus bis sieben, das Ende der Geschichte |
 
-Zahlen, Buchstaben und Rätsel wechseln sich ab. Reime kommen vor Anlauten, Anlaute vor Buchstaben und jeder Buchstabe
-vor dem ersten ganzen Wort. Keine Ziffer wird gefragt, bevor sie gezählt wurde. Das prüft das Programm für jede Seite.
+Zahlen, Buchstaben und Rätsel wechseln sich ab. Jeder Buchstabe kommt vor dem ersten ganzen Wort dran, und keine
+Ziffer wird gefragt, bevor sie gezählt wurde. Das prüft das Programm.
 Die Reihenfolge bleibt trotzdem ein Vorschlag: Wenn das Kind zuerst zum Drachen will, dann fangt mit dem Drachen an.
 
 Zwei Seiten der Spielanleitung zeigen, was jede Seite übt, mit einem Tipp für die Großen.
-[Die Studien dahinter](miniluek-sheets/presets/atlas/research.md) (englisch) sagen auch, was gut belegt ist und was unsere eigene Idee.
 
 **Eine Geschichte zieht sich durch den Atlas.** Eine Maus rutscht eine Feder hinunter und hat auf einmal eine Kirsche auf dem Kopf.
 Ihr lest vor und haltet bei jeder Nummer an. Das Kind sagt das fehlende Wort und findet es, erst als Bild, später gedruckt.

@@ -4,9 +4,10 @@
 
 **46 picture pages to print for the miniLÜK box, and a generator for sheets of your own.** On every
 Atlas page something is going on: a pillow spell, a topsy-turvy race, a mouse with a cherry for a hat. Twelve
-numbers ask twelve questions, and the child answers all of them.
+numbers ask twelve questions, and the child answers all of them. Every page builds on
+[a study or a teaching guideline](#the-science).
 
-**[Download the Atlas](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-en.pdf)** · [Cover, rules, star map, skills, paper tiles, fit test](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-HowTo-en.pdf) · [Make your own sheets](#make-your-own-sheets)
+**[Download the Atlas](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-en.pdf)** · [Cover, rules, star map, skills, paper tiles, fit test](https://github.com/micuintus/miniluek-sheets/releases/latest/download/Atlas-HowTo-en.pdf) · [The science](#the-science) · [Make your own sheets](#make-your-own-sheets)
 
 ![Nia flies through the night on a giant cherry, the mouse holds on, the fox looks up](docs/atlas-cover.jpg)
 
@@ -24,6 +25,23 @@ numbers ask twelve questions, and the child answers all of them.
 
 No box? Cut out the paper tiles in the how-to sheet. Not sure about the size? Print its fit test first.
 
+## The science
+
+Every page builds on a study or on a guideline for early teaching.
+**[The full list](miniluek-sheets/presets/atlas/research.md)** names the source for each of the 46, mostly with the page to look up.
+
+| In the Atlas | Where it comes from |
+|---|---|
+| **Sounds before letters:** rhymes, then words that start alike, then letters | The first two steps in the [2022 preschool guide](https://files.eric.ed.gov/fulltext/ED621926.pdf) of the What Works Clearinghouse, a service of the U.S. education department (pp. 46–47). Strong evidence, nine studies. |
+| **Numbers step by step:** small sets, counting, comparing, numerals, then sums | The five steps in its [2013 guide to early maths](https://files.eric.ed.gov/fulltext/ED544376.pdf) (p. 1). Moderate evidence, 23 studies, but none of them tested the order itself. |
+| **A story to listen to,** with a pause before each missing word | Reading together has strong evidence, 17 studies (2022 guide, p. 53). In [a trial with 60 preschoolers](https://eric.ed.gov/?id=EJ1226484), a pause before a new word helped them learn it. |
+| **A plain surface under most sets to count,** away from the busy scene | Preschoolers [counted less well](https://doi.org/10.1111/cdev.12028) with richly detailed objects they already knew. |
+| **The child chooses,** and the star is a diary, not a prize | Choice raised motivation across [41 studies](https://eric.ed.gov/?id=EJ787695). An award promised in advance [lowered later interest](https://eric.ed.gov/?id=EJ085275). |
+| **Counting hands:** index finger first in English, thumb first in German | That is how most of [61 British and 60 German adults](https://doi.org/10.31234/osf.io/suhej) showed one and three. |
+
+The ratings belong to the advice in the guides. **Nobody has tested the Atlas itself yet.** Use it to practise what the child
+has already met with real things, in talk and in books.
+
 ## Where to today?
 
 The star map in the how-to sheet has a little picture from every page. The child picks one and colours in its star
@@ -38,12 +56,11 @@ afterwards. One page a day is plenty, and favourites may come round again.
 | 3 Up to ten, the whole alphabet | 24–35 | ten in a chest, capitals and lowercase, larger numbers, odd one out, one more, [letters overboard](docs/atlas-storm.jpg), [the dragon’s letter patches](docs/atlas-pyjamas.jpg), one less, word beginnings, [counting in a busy picture](docs/atlas-farm.jpg) |
 | 4 First words, first sums | 36–46 | the story goes to the circus, [fairy sums to five](docs/atlas-fairies.jpg), riddles, who is hiding, whole words, [roll and hop](docs/atlas-hop.jpg), [mirror wings](docs/atlas-wings.jpg), sums to seven, [how the story ends](docs/atlas-swap.jpg) |
 
-Numbers, letters and puzzles take turns. Rhymes come before first sounds, first sounds before letters, and every
-letter before the first whole word. No numeral is asked for before it has been counted. The program checks this
-for every page. The order is still only a suggestion: if the child wants the dragon first, start with the dragon.
+Numbers, letters and puzzles take turns. Every letter comes up before the first whole word, and no numeral is asked for
+before it has been counted. The program checks this. The order is still only a suggestion: if the child wants the dragon
+first, start with the dragon.
 
 Two pages of the how-to sheet list what each page practises, with a tip for the grown-up.
-[The research behind it](miniluek-sheets/presets/atlas/research.md) says what is well supported and what is our own idea.
 
 **One story runs through the Atlas.** A mouse slides down a feather and lands with a cherry on her head. You read aloud and
 stop at each number. The child says the missing word and finds it, first as a picture, later in print.
